@@ -1,0 +1,486 @@
+[
+ {
+  "collection_name": "Single-cell analyses of renal cell cancers reveal insights into tumor microenvironment, cell of origin, and therapy response",
+  "publication_title": "Zhang et al. (2021) Proc. Natl. Acad. Sci. U.S.A.",
+  "tissues": [
+   "kidney"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Immune microniches shape intestinal Treg function",
+  "publication_title": "Gu et al. (2024) Nature",
+  "tissues": [
+   "colon",
+   "lymph node",
+   "small intestine"
+  ],
+  "organisms": [
+   "Mus musculus"
+  ]
+ },
+ {
+  "collection_name": "Transcriptome Analysis of Archived Tumor Tissues by Visium, GeoMx DSP, and Chromium Methods Reveals Inter- and Intra-Patient Heterogeneity",
+  "publication_title": "Dong et al. (2024) bioRxiv",
+  "tissues": [
+   "exocrine gland"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single cell transcriptional and chromatin accessibility profiling redefine cellular heterogeneity in the adult human kidney",
+  "publication_title": "Muto et al. (2021) Nat Commun",
+  "tissues": [
+   "kidney"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A molecular cell atlas of the human lung from single cell RNA sequencing",
+  "publication_title": "Travaglini et al. (2020) Nature",
+  "tissues": [
+   "blood",
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Spatiotemporal immune zonation of the human kidney",
+  "publication_title": "Stewart et al. (2019) Science",
+  "tissues": [
+   "kidney"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Multimodal benchmarking dataset for renal cortex characterization (mBDRC)",
+  "publication_title": "Acera-Mateos et al. (2025) bioRxiv",
+  "tissues": [
+   "kidney"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Exploring cellular changes in ruptured human quadriceps tendons at single-cell resolution",
+  "publication_title": "Mimpen et al. (2025) The Journal of Physiology",
+  "tissues": [
+   "musculature"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Pediatric FGID lamina propria of ileum biopsies.",
+  "publication_title": "Zheng et al. (2021) medRxiv",
+  "tissues": [
+   "small intestine"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Integrated adult and foetal heart single-cell RNA sequencing",
+  "publication_title": "Knight-Schrijver et al. (2022) Nat Cardiovasc Res",
+  "tissues": [
+   "heart"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function",
+  "publication_title": "Seeker et al. (2023) acta neuropathol commun",
+  "tissues": [
+   "spinal cord",
+   "brain"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Healthy living donor kidney",
+  "publication_title": "McEvoy et al. (2022) Nat Commun",
+  "tissues": [
+   "kidney"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A molecular single-cell lung atlas of lethal COVID-19",
+  "publication_title": "Melms et al. (2021) Nature",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Human skeletal muscle ageing atlas",
+  "publication_title": "Kedlian et al. (2024) Nat Aging",
+  "tissues": [
+   "musculature"
+  ],
+  "organisms": [
+   "Mus musculus"
+  ]
+ },
+ {
+  "collection_name": "Brain vascular single-cell multi-omics elucidates disease risk associations",
+  "publication_title": "",
+  "tissues": [
+   "brain"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Cellular heterogeneity and dynamics of the human uterus in healthy premenopausal women",
+  "publication_title": "Ulrich et al. (2024) Proc. Natl. Acad. Sci. U.S.A.",
+  "tissues": [
+   "uterus"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "An Integrated Single Cell Atlas of Human Periodontitis",
+  "publication_title": "Easter et al. (2024) Nat Commun",
+  "tissues": [
+   "mucosa"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "LungMAP \u2014 The genomic, epigenomic and biophysical cues controlling the emergence of the gas exchange niche in the lung.",
+  "publication_title": "Zepp et al. (2021) Science",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Mus musculus"
+  ]
+ },
+ {
+  "collection_name": "Anomalous Epithelial Variations and Ectopic Inflammatory Response in Chronic Obstructive Pulmonary Disease",
+  "publication_title": "Watanabe et al. (2022) Am J Respir Cell Mol Biol",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A molecular cell atlas of COVID-19 initiation in human lung",
+  "publication_title": "Wu et al. (2024) Journal of Experimental Medicine",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates",
+  "publication_title": "He et al. (2022) Cell",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Human Breast Cancer Single Cell Atlas",
+  "publication_title": "Chen et al. (2025) bioRxiv",
+  "tissues": [
+   "breast"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single cell RNA sequencing of the human embryonic meninges at 5-13 weeks post conception",
+  "publication_title": "",
+  "tissues": [
+   "brain"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution",
+  "publication_title": "Wong et al. (2024) American Journal of Transplantation",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Automatic cell-type harmonization and integration across Human Cell Atlas datasets",
+  "publication_title": "Xu et al. (2023) Cell",
+  "tissues": [
+   "musculature"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Mouse Post-Flu Time Series",
+  "publication_title": "Niethamer et al. (2025) Cell Stem Cell",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Mus musculus"
+  ]
+ },
+ {
+  "collection_name": "Bronchopulmonary Dysplasia",
+  "publication_title": "",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A spatial human thymus cell atlas mapped to a continuous tissue axis",
+  "publication_title": "Yayon et al. (2024) Nature",
+  "tissues": [
+   "endocrine gland"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single-cell RNA sequencing unifies developmental programs of Esophageal and Gastric Intestinal Metaplasia",
+  "publication_title": "Nowicki-Osuch et al. (2023) Cancer Discovery",
+  "tissues": [
+   "esophagus",
+   "stomach",
+   "esophagogastric junction",
+   "small intestine"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Cells of the adult human heart",
+  "publication_title": "Litvi\u0148ukov\u00e1 et al. (2020) Nature",
+  "tissues": [
+   "heart"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Tabula Muris Senis",
+  "publication_title": "The Tabula Muris Consortium et al. (2020) Nature",
+  "tissues": [
+   "heart",
+   "bone marrow",
+   "kidney",
+   "liver",
+   "urinary bladder",
+   "large intestine",
+   "adipose tissue",
+   "musculature",
+   "tongue",
+   "spleen",
+   "skin of body",
+   "pancreas",
+   "endocrine gland",
+   "lung",
+   "exocrine gland"
+  ],
+  "organisms": [
+   "Mus musculus"
+  ]
+ },
+ {
+  "collection_name": "Spatially organized multicellular immune hubs in human colorectal cancer",
+  "publication_title": "Pelka et al. (2021) Cell",
+  "tissues": [
+   "large intestine"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Human CellCards Multi-Study CellRef 1.0 Atlas",
+  "publication_title": "Guo et al. (2023) Nat Commun",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single-cell RNA-seq analysis of Interstitial Lung Disease (ILD) subtypes",
+  "publication_title": "Natri et al. (2024) Nat Genet",
+  "tissues": [
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Cells of the human intestinal tract mapped across space and time",
+  "publication_title": "Elmentaite et al. (2021) Nature",
+  "tissues": [
+   "colon",
+   "large intestine",
+   "lymph node",
+   "small intestine"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "A spatially resolved single cell genomic atlas of the adult human breast",
+  "publication_title": "Kumar et al. (2023) Nature",
+  "tissues": [
+   "breast"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single cell atlas of the human optic nerve",
+  "publication_title": "",
+  "tissues": [
+   "eye"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Single-cell integration reveals metaplasia in inflammatory gut diseases",
+  "publication_title": "Oliver et al. (2024) Nature",
+  "tissues": [
+   "esophagus",
+   "colon",
+   "small intestine",
+   "stomach",
+   "large intestine",
+   "intestine",
+   "lymph node"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "High-resolution single-cell atlas reveals diversity and plasticity of tumor-associated neutrophils in non-small cell lung cancer",
+  "publication_title": "Salcher et al. (2022) Cancer Cell",
+  "tissues": [
+   "liver",
+   "brain",
+   "adrenal gland",
+   "pleural fluid",
+   "lung",
+   "lymph node"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Human breast cell atlas",
+  "publication_title": "Reed et al. (2024) Nat Genet",
+  "tissues": [
+   "breast"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "The integrated Human Lung Cell Atlas",
+  "publication_title": "Sikkema et al. (2023) Nat Med",
+  "tissues": [
+   "nose",
+   "lung"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ },
+ {
+  "collection_name": "Tabula Sapiens",
+  "publication_title": "The Tabula Sapiens Consortium* et al. (2022) Science",
+  "tissues": [
+   "liver",
+   "uterus",
+   "peripheral nervous system",
+   "testis",
+   "bladder organ",
+   "sensory system",
+   "vasculature",
+   "bone marrow",
+   "colon",
+   "kidney",
+   "small intestine",
+   "adipose tissue",
+   "musculature",
+   "tongue",
+   "pancreas",
+   "lung",
+   "heart",
+   "prostate gland",
+   "stomach",
+   "spleen",
+   "endocrine gland",
+   "skin of body",
+   "blood",
+   "lymph node",
+   "mucosa",
+   "eye",
+   "ovary",
+   "large intestine",
+   "exocrine gland"
+  ],
+  "organisms": [
+   "Homo sapiens"
+  ]
+ }
+]

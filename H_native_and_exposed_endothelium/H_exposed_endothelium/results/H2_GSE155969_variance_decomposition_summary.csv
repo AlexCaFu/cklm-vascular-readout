@@ -1,0 +1,7 @@
+"quantity","25%","50%","75%","n_genes","share_genes_MS_line_exceeds_MS_treatment","share_genes_MS_tied","expected_share_if_no_line_and_no_treatment_effect","expected_fraction_of_sum_of_squares_under_no_effect"
+"fraction of sum of squares: cell line",0.4,0.62,0.874,32725,0.648,0.137,0.577,0.4
+"fraction: treatment",0.019,0.103,0.2,32725,0.648,0.137,0.577,0.2
+"fraction: residual",0.043,0.171,0.4,32725,0.648,0.137,0.577,0.4
+"SD between lines (variance component)",0,0.176,0.377,32725,0.648,0.137,0.577,NA
+"absolute treatment effect",0.081,0.157,0.28,32725,0.648,0.137,0.577,NA
+"residual SD",0.11,0.19,0.291,32725,0.648,0.137,0.577,NA

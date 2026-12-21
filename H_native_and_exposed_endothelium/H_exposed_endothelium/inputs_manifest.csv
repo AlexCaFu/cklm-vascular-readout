@@ -1,0 +1,4 @@
+file,url,release_or_record,access_date,bytes,sha256
+GSE125898_RAW.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125898/suppl/GSE125898_RAW.tar,"GEO GSE125898, public 31 Jan 2019, last update 15 Apr 2025",2026-12-05,39690240,39828be8521389731a43c8b53f4c0d293639c3e5bd9e2be67fc55929010bf9fe
+GSE155969_DESeq2_vsd_exp.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE155nnn/GSE155969/suppl/GSE155969_DESeq2_vsd_exp.txt.gz,"GEO GSE155969, public 2 Feb 2021",2026-12-05,1320994,9741cb8d4b1f512788b9dd3daf8023e70a105f014f0043bd7607033ec77d0690
+GSE125898_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125898/matrix/GSE125898_series_matrix.txt.gz,"GEO series matrix (probe-set level; not used in the analysis, kept for the record)",2026-12-05,5661582,a70ecd28772ab3fd06e9e42000a429740c3bccb2a717e5340c44f35937ad459e

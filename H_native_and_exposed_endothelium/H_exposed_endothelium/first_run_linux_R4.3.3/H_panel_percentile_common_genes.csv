@@ -1,0 +1,145 @@
+"dataset","gene","sample","group","percentile_common_genes","class","n_common_genes"
+"GSE125898","LPL","GSM3584445","CKD_without_MI",67.1,"indeterminate",17434
+"GSE125898","LPL","GSM3584446","CKD_without_MI",66.6,"indeterminate",17434
+"GSE125898","LPL","GSM3584447","CKD_without_MI",68.9,"indeterminate",17434
+"GSE125898","LPL","GSM3584448","CKD_with_MI",75.7,"indeterminate",17434
+"GSE125898","LPL","GSM3584449","CKD_with_MI",76.4,"indeterminate",17434
+"GSE125898","LPL","GSM3584450","CKD_with_MI",76.8,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584445","CKD_without_MI",41.8,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584446","CKD_without_MI",43.2,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584447","CKD_without_MI",41.2,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584448","CKD_with_MI",45.3,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584449","CKD_with_MI",44.2,"indeterminate",17434
+"GSE125898","GPIHBP1","GSM3584450","CKD_with_MI",43.6,"indeterminate",17434
+"GSE125898","CD36","GSM3584445","CKD_without_MI",0.6,"below antigenomic median",17434
+"GSE125898","CD36","GSM3584446","CKD_without_MI",0.5,"below antigenomic median",17434
+"GSE125898","CD36","GSM3584447","CKD_without_MI",0.8,"below antigenomic median",17434
+"GSE125898","CD36","GSM3584448","CKD_with_MI",0.2,"below antigenomic median",17434
+"GSE125898","CD36","GSM3584449","CKD_with_MI",0.4,"below antigenomic median",17434
+"GSE125898","CD36","GSM3584450","CKD_with_MI",0.2,"below antigenomic median",17434
+"GSE125898","LDLR","GSM3584445","CKD_without_MI",83.8,"above antigenomic p95",17434
+"GSE125898","LDLR","GSM3584446","CKD_without_MI",80.3,"indeterminate",17434
+"GSE125898","LDLR","GSM3584447","CKD_without_MI",81.7,"above antigenomic p95",17434
+"GSE125898","LDLR","GSM3584448","CKD_with_MI",75.5,"indeterminate",17434
+"GSE125898","LDLR","GSM3584449","CKD_with_MI",76.6,"indeterminate",17434
+"GSE125898","LDLR","GSM3584450","CKD_with_MI",75.7,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584445","CKD_without_MI",40.6,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584446","CKD_without_MI",40.5,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584447","CKD_without_MI",43.7,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584448","CKD_with_MI",38.3,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584449","CKD_with_MI",38.5,"indeterminate",17434
+"GSE125898","VLDLR","GSM3584450","CKD_with_MI",38.4,"indeterminate",17434
+"GSE125898","LRP1","GSM3584445","CKD_without_MI",40.1,"indeterminate",17434
+"GSE125898","LRP1","GSM3584446","CKD_without_MI",36.6,"indeterminate",17434
+"GSE125898","LRP1","GSM3584447","CKD_without_MI",38.4,"indeterminate",17434
+"GSE125898","LRP1","GSM3584448","CKD_with_MI",34.8,"indeterminate",17434
+"GSE125898","LRP1","GSM3584449","CKD_with_MI",36.4,"indeterminate",17434
+"GSE125898","LRP1","GSM3584450","CKD_with_MI",34.6,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584445","CKD_without_MI",76.5,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584446","CKD_without_MI",73.6,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584447","CKD_without_MI",74.3,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584448","CKD_with_MI",72.6,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584449","CKD_with_MI",72.8,"indeterminate",17434
+"GSE125898","SCARB1","GSM3584450","CKD_with_MI",73.6,"indeterminate",17434
+"GSE125898","OLR1","GSM3584445","CKD_without_MI",5.1,"below antigenomic median",17434
+"GSE125898","OLR1","GSM3584446","CKD_without_MI",3.4,"below antigenomic median",17434
+"GSE125898","OLR1","GSM3584447","CKD_without_MI",3,"below antigenomic median",17434
+"GSE125898","OLR1","GSM3584448","CKD_with_MI",4.6,"below antigenomic median",17434
+"GSE125898","OLR1","GSM3584449","CKD_with_MI",3.4,"below antigenomic median",17434
+"GSE125898","OLR1","GSM3584450","CKD_with_MI",3.9,"below antigenomic median",17434
+"GSE125898","ANGPTL4","GSM3584445","CKD_without_MI",95.8,"above antigenomic p95",17434
+"GSE125898","ANGPTL4","GSM3584446","CKD_without_MI",95.6,"above antigenomic p95",17434
+"GSE125898","ANGPTL4","GSM3584447","CKD_without_MI",95.3,"above antigenomic p95",17434
+"GSE125898","ANGPTL4","GSM3584448","CKD_with_MI",95.3,"above antigenomic p95",17434
+"GSE125898","ANGPTL4","GSM3584449","CKD_with_MI",95.7,"above antigenomic p95",17434
+"GSE125898","ANGPTL4","GSM3584450","CKD_with_MI",95.6,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584445","CKD_without_MI",99.7,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584446","CKD_without_MI",99.7,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584447","CKD_without_MI",99.7,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584448","CKD_with_MI",99.7,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584449","CKD_with_MI",99.7,"above antigenomic p95",17434
+"GSE125898","PECAM1","GSM3584450","CKD_with_MI",99.7,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584445","CKD_without_MI",99.7,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584446","CKD_without_MI",99.6,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584447","CKD_without_MI",99.7,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584448","CKD_with_MI",99.6,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584449","CKD_with_MI",99.6,"above antigenomic p95",17434
+"GSE125898","CDH5","GSM3584450","CKD_with_MI",99.6,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584445","CKD_without_MI",97.5,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584446","CKD_without_MI",96.7,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584447","CKD_without_MI",96.8,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584448","CKD_with_MI",95.5,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584449","CKD_with_MI",96,"above antigenomic p95",17434
+"GSE125898","VWF","GSM3584450","CKD_with_MI",96.2,"above antigenomic p95",17434
+"GSE155969","LPL","CTL273","vehicle",37.7,"above floor",17434
+"GSE155969","LPL","CTL78","vehicle",55.2,"above floor",17434
+"GSE155969","LPL","CTLC2","vehicle",33.1,"above floor",17434
+"GSE155969","LPL","UTH273","uremic_toxins",36.7,"above floor",17434
+"GSE155969","LPL","UTH78","uremic_toxins",43.9,"above floor",17434
+"GSE155969","LPL","UTHC2","uremic_toxins",10.4,"at floor of transformation",17434
+"GSE155969","GPIHBP1","CTL273","vehicle",27.7,"above floor",17434
+"GSE155969","GPIHBP1","CTL78","vehicle",26,"above floor",17434
+"GSE155969","GPIHBP1","CTLC2","vehicle",10.9,"at floor of transformation",17434
+"GSE155969","GPIHBP1","UTH273","uremic_toxins",23,"above floor",17434
+"GSE155969","GPIHBP1","UTH78","uremic_toxins",10.7,"at floor of transformation",17434
+"GSE155969","GPIHBP1","UTHC2","uremic_toxins",10.4,"at floor of transformation",17434
+"GSE155969","CD36","CTL273","vehicle",22.6,"above floor",17434
+"GSE155969","CD36","CTL78","vehicle",30,"above floor",17434
+"GSE155969","CD36","CTLC2","vehicle",31.6,"above floor",17434
+"GSE155969","CD36","UTH273","uremic_toxins",10.7,"at floor of transformation",17434
+"GSE155969","CD36","UTH78","uremic_toxins",22.9,"above floor",17434
+"GSE155969","CD36","UTHC2","uremic_toxins",27.4,"above floor",17434
+"GSE155969","LDLR","CTL273","vehicle",97.9,"above floor",17434
+"GSE155969","LDLR","CTL78","vehicle",97.9,"above floor",17434
+"GSE155969","LDLR","CTLC2","vehicle",98.2,"above floor",17434
+"GSE155969","LDLR","UTH273","uremic_toxins",98.7,"above floor",17434
+"GSE155969","LDLR","UTH78","uremic_toxins",98.3,"above floor",17434
+"GSE155969","LDLR","UTHC2","uremic_toxins",98.4,"above floor",17434
+"GSE155969","VLDLR","CTL273","vehicle",47.8,"above floor",17434
+"GSE155969","VLDLR","CTL78","vehicle",43.4,"above floor",17434
+"GSE155969","VLDLR","CTLC2","vehicle",37,"above floor",17434
+"GSE155969","VLDLR","UTH273","uremic_toxins",53.3,"above floor",17434
+"GSE155969","VLDLR","UTH78","uremic_toxins",46.8,"above floor",17434
+"GSE155969","VLDLR","UTHC2","uremic_toxins",46.7,"above floor",17434
+"GSE155969","LRP1","CTL273","vehicle",98.4,"above floor",17434
+"GSE155969","LRP1","CTL78","vehicle",99.5,"above floor",17434
+"GSE155969","LRP1","CTLC2","vehicle",99.8,"above floor",17434
+"GSE155969","LRP1","UTH273","uremic_toxins",97.8,"above floor",17434
+"GSE155969","LRP1","UTH78","uremic_toxins",99.4,"above floor",17434
+"GSE155969","LRP1","UTHC2","uremic_toxins",99.4,"above floor",17434
+"GSE155969","SCARB1","CTL273","vehicle",85,"above floor",17434
+"GSE155969","SCARB1","CTL78","vehicle",78,"above floor",17434
+"GSE155969","SCARB1","CTLC2","vehicle",79.6,"above floor",17434
+"GSE155969","SCARB1","UTH273","uremic_toxins",84.9,"above floor",17434
+"GSE155969","SCARB1","UTH78","uremic_toxins",83.8,"above floor",17434
+"GSE155969","SCARB1","UTHC2","uremic_toxins",85.1,"above floor",17434
+"GSE155969","OLR1","CTL273","vehicle",24.9,"above floor",17434
+"GSE155969","OLR1","CTL78","vehicle",11,"at floor of transformation",17434
+"GSE155969","OLR1","CTLC2","vehicle",56.4,"above floor",17434
+"GSE155969","OLR1","UTH273","uremic_toxins",30.8,"above floor",17434
+"GSE155969","OLR1","UTH78","uremic_toxins",10.7,"at floor of transformation",17434
+"GSE155969","OLR1","UTHC2","uremic_toxins",58.2,"above floor",17434
+"GSE155969","ANGPTL4","CTL273","vehicle",91.3,"above floor",17434
+"GSE155969","ANGPTL4","CTL78","vehicle",64.5,"above floor",17434
+"GSE155969","ANGPTL4","CTLC2","vehicle",96.6,"above floor",17434
+"GSE155969","ANGPTL4","UTH273","uremic_toxins",96.8,"above floor",17434
+"GSE155969","ANGPTL4","UTH78","uremic_toxins",84.6,"above floor",17434
+"GSE155969","ANGPTL4","UTHC2","uremic_toxins",97.8,"above floor",17434
+"GSE155969","PECAM1","CTL273","vehicle",98.5,"above floor",17434
+"GSE155969","PECAM1","CTL78","vehicle",93.8,"above floor",17434
+"GSE155969","PECAM1","CTLC2","vehicle",57.1,"above floor",17434
+"GSE155969","PECAM1","UTH273","uremic_toxins",98.4,"above floor",17434
+"GSE155969","PECAM1","UTH78","uremic_toxins",91.7,"above floor",17434
+"GSE155969","PECAM1","UTHC2","uremic_toxins",54,"above floor",17434
+"GSE155969","CDH5","CTL273","vehicle",99,"above floor",17434
+"GSE155969","CDH5","CTL78","vehicle",93.7,"above floor",17434
+"GSE155969","CDH5","CTLC2","vehicle",58.6,"above floor",17434
+"GSE155969","CDH5","UTH273","uremic_toxins",98.9,"above floor",17434
+"GSE155969","CDH5","UTH78","uremic_toxins",89.2,"above floor",17434
+"GSE155969","CDH5","UTHC2","uremic_toxins",52.9,"above floor",17434
+"GSE155969","VWF","CTL273","vehicle",71.3,"above floor",17434
+"GSE155969","VWF","CTL78","vehicle",63,"above floor",17434
+"GSE155969","VWF","CTLC2","vehicle",39.6,"above floor",17434
+"GSE155969","VWF","UTH273","uremic_toxins",61.9,"above floor",17434
+"GSE155969","VWF","UTH78","uremic_toxins",51.9,"above floor",17434
+"GSE155969","VWF","UTHC2","uremic_toxins",40.7,"above floor",17434

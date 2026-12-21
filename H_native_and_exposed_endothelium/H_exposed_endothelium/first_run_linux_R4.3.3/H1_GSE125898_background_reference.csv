@@ -1,0 +1,7 @@
+"sample","antigenomic_min","antigenomic_median","antigenomic_p95","antigenomic_max","intron_control_median","share_of_genes_above_antigenomic_p95","share_of_genes_above_antigenomic_median"
+"GSM3584445",1.456,3.676,9,9.194,3.918,0.177,0.888
+"GSM3584446",1.17,3.67,8.915,9.111,4.277,0.186,0.887
+"GSM3584447",1.231,3.511,8.73,9.011,4.188,0.215,0.898
+"GSM3584448",1.115,3.652,8.919,9.162,4.38,0.187,0.89
+"GSM3584449",1.324,3.66,8.887,9.108,4.249,0.191,0.887
+"GSM3584450",1.417,3.681,8.878,9.056,4.457,0.191,0.888

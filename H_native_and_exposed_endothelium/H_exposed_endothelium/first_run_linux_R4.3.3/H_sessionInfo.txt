@@ -1,0 +1,30 @@
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+[1] C
+
+time zone: Europe/Berlin
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] hugene10sttranscriptcluster.db_8.8.0 org.Hs.eg.db_3.18.0                  AnnotationDbi_1.64.1                 pd.hugene.1.0.st.v1_3.14.1           DBI_1.2.2                           
+ [6] RSQLite_2.3.4                        limma_3.58.1                         oligo_1.66.0                         Biostrings_2.70.3                    GenomeInfoDb_1.38.8                 
+[11] XVector_0.42.0                       IRanges_2.36.0                       S4Vectors_0.40.2                     Biobase_2.62.0                       oligoClasses_1.64.0                 
+[16] BiocGenerics_0.48.1                 
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.6-5                bit_4.0.5                   preprocessCore_1.64.0       compiler_4.3.3              BiocManager_1.30.22         crayon_1.5.2                SummarizedExperiment_1.32.0
+ [8] blob_1.2.4                  affxparser_1.74.0           GenomicRanges_1.54.1        bitops_1.0-7                png_0.1-8                   splines_4.3.3               statmod_1.5.0              
+[15] fastmap_1.1.1               lattice_0.22-5              R6_2.5.1                    S4Arrays_1.2.1              ff_4.5.3                    iterators_1.0.14            DelayedArray_0.28.0        
+[22] MatrixGenerics_1.14.0       GenomeInfoDbData_1.2.11     affyio_1.72.0               rlang_1.1.3                 KEGGREST_1.42.0             cachem_1.0.8                bit64_4.0.5                
+[29] memoise_2.0.1               SparseArray_1.2.4           cli_3.6.2                   zlibbioc_1.48.2             foreach_1.5.2               grid_4.3.3                  vctrs_0.6.5                
+[36] codetools_0.2-19            abind_1.4-5                 RCurl_1.98-1.14             httr_1.4.7                  pkgconfig_2.0.3             matrixStats_1.2.0           tools_4.3.3                
