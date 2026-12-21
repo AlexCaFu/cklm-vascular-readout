@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "cklm-vascular-readout: analyses for 'Human vascular organoids to test serum effects on pericyte coverage in cardiovascular-kidney-liver-metabolic (CKLM) syndrome'"
+type: software
+authors:
+  - family-names: "Nájera-Segura"
+    given-names: "Nahui Samanta"
+  - family-names: "Serrano-Ortega"
+    given-names: "María Magdalena"
+  - family-names: "Pérez-Campos"
+    given-names: "Eduardo"
+  - family-names: "Núñez Moreno"
+    given-names: "René"
+  - family-names: "Núñez Durán"
+    given-names: "Salvador"
+  - family-names: "Moreno-Cabral"
+    given-names: "Sonia"
+  - family-names: "Hernández-Huerta"
+    given-names: "María Teresa"
+  - family-names: "Cabrera-Fuentes"
+    given-names: "Hector A."
+    orcid: "https://orcid.org/0000-0002-8502-7098"
+version: "1.6.2"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/AlexCaFu/cklm-vascular-readout"
