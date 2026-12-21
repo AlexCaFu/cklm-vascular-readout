@@ -1,0 +1,31 @@
+pmid,field,v1_0,v1_1,source
+36458540,readout_primary,M,S,sample19_adjudication
+37689702,readout_primary,M,S,sample19_adjudication
+37802037,readout_primary,NR,S,sample19_adjudication
+41268340,readout_primary,M,Q,sample19_adjudication
+42816545,readout_primary,M,NR,sample19_adjudication
+35709328,readout_primary,M,S,groups46_adjudication
+38365780,readout_primary,M,S,groups46_adjudication
+38754427,readout_primary,NR,M,groups46_adjudication
+40478324,readout_primary,NR,M,groups46_adjudication
+36697403,readout_primary,M,Q,groups46_adjudication
+39049437,readout_primary,M,Q,groups46_adjudication
+41094042,readout_primary,M,Q,groups46_adjudication
+41787093,readout_primary,M,S,groups46_adjudication
+39300854,include,yes,no,groups46_adjudication
+39300854,exclusion_reason,,R3 (adjudicated v1.1),groups46_adjudication
+40275401,include,yes,no,groups46_adjudication
+40275401,exclusion_reason,,R3 (adjudicated v1.1),groups46_adjudication
+35709328,n_lines,1,NR,nlines_adjudicated
+38365780,n_lines,NR,1,nlines_adjudicated
+38754427,n_lines,NR,1,nlines_adjudicated
+41800458,n_lines,NR,1,nlines_adjudicated
+41071880,n_lines,3,NR,nlines_adjudicated
+41787093,n_lines,1,NR,nlines_adjudicated
+42446805,n_lines,3,2,nlines_adjudicated
+42560887,n_lines,3,NR,nlines_adjudicated
+35661927,n_lines,2,1,nlines_adjudicated
+38592587,n_lines,4,1,nlines_adjudicated
+40463206,n_lines,3,NR,nlines_adjudicated
+41094042,n_lines,3,1,nlines_adjudicated
+41448181,n_lines,3,NR,nlines_adjudicated

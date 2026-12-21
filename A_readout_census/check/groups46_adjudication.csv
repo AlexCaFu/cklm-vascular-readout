@@ -1,0 +1,13 @@
+pmid,field,final_v1,pass3,adjudicated,reason
+35709328,readout_primary,M,S,S,"Coloc2 automatic-threshold colocalization for the first organoid result (clarification 2)"
+38365780,readout_primary,M,S,S,"Angiogenesis Analyzer plugin in ImageJ quantified the network (clarification 2)"
+38754427,readout_primary,NR,M,M,"NIS Elements named for lumen perimeter and diameter without an automated procedure (clarification 4 by analogy)"
+40478324,readout_primary,NR,M,M,"Fig 1E: observer counts of sufficiently and insufficiently sprouted networks"
+40516530,readout_primary,M,Q,M,"Sprout length of GFP+ sprouts measured in ImageJ is a quantified vascular phenotype; first coder correct"
+36697403,readout_primary,M,Q,Q,"All vascular results are images; quantified items (organoid diameter, HIF1a+ cells, ELISA) are not vascular image phenotypes"
+39049437,readout_primary,M,Q,Q,"First vascular-organoid result (ROS, Ac-LDL) quantified by flow cytometry; confocal images not quantified"
+41094042,readout_primary,M,Q,Q,"Only quantified image readout is organoid surface area; vascular structures shown by whole-mount staining only"
+41787093,readout_primary,M,S,S,"Custom Fiji macro for endothelial-pericyte line intensity (clarification 2, custom scripts)"
+39300854,include,yes,no (R3),no (R3),"Authors state vascularization structure was not assessed; organoids used as fusion partner, gene expression only"
+40275401,include,yes,no (R3),no (R3),"Organoids used as a vesicle source; vascular markers stained on dissociated replated cells"
+42446805,include,yes,no (R1),yes,"Protocol article with representative images; kept included for consistency with other protocol articles with data (37969757, 39760384, 41447524)"

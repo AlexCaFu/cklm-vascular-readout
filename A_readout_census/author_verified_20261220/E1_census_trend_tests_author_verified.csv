@@ -1,0 +1,3 @@
+outcome,n_studies,events,test,statistic,value,lo,hi,p
+"""automated readout (S or P), full-text studies, author-verified coding""",71,25,not recomputed,,,,,
+"automated readout (S or P), full-text studies, author-verified coding",71,25,"logistic regression, odds ratio per publication year",OR,1.130,0.826,1.546,

@@ -1,0 +1,28 @@
+pmid,n_lines_final,quote,reason
+37802037,NR,iVEC from 625-A4 iPSCs or LifeAct-mCherry reporter iPSC were seeded,iVOs made from 625-A4 or a LifeAct reporter line whose parental line is not stated; donor count for the iVO readout cannot be determined. 1383D2/1383D6/625-A4 list is study-wide.
+38778363,1,H9 cells (WiCell) were cultured on Matrigel-coated plates,"Only parental line is H9; ENG+/- clones are CRISPR edits of hPSCs (46,XX), isogenic derivatives count as one."
+40996655,3,CM lesions from two patients (#3921 and #4221) and one age- and sex-matched,"VO induction section uses 'normal and CM iPSCs', which Methods define as lines from 2 CM donors plus 1 normal donor."
+41613110,2,differentiation of either H9 embryonic stem cells or NC8 human iPSC,"BVO-specific Methods name two independent lines (H9 ESC, NC8 iPSC) as the organoid source."
+35709328,NR,Human-induced pluripotent stem cells were obtained from Gibco (Thermo),No line named and no count stated for the vascular organoids.
+38365780,1,"In brief, NC8 stem cell colonies were harvested using Accutase",BVO Methods name a single line (NC8).
+38754427,1,H9 ESCs were induced to mesoderm by CHIR99021 and BMP4,First vascular-organoid result (BVO and BBB assembloid characterization) uses H9 only; patient iPSCs enter later results.
+41800458,1,Human Induced Pluripotent Stem Cells (DYR0100) ... were obtained from Cell Bank,"Only one PSC line in the study; BVOs generated from 'iPSCs', so a single donor background."
+40478324,1,The hiPSC lines AICS-0036–006 [WTC-mEGFP-Safe harbor locus (AAVS1)-cl6,All lines and CCM KO clones derive from parental WTC; isogenic derivatives count as one donor.
+40710334,NR,All experiments were conducted using biological replicates from 10 individuals,Study-wide statement also covering primary ECs; number of hiPSC lines used for AVM organoids not stated.
+41071880,NR,We used three independent iPS cell lines in our experiments,Study-wide statement (iPSCs also used for retinal organoids); Fig. 1 VO readout (n = 14 organoids) not tied to lines.
+41447524,1,Dox-inducible ETV2-BJ-iPSCs and Dox-inducible NKX3.1-BJ-iPSCs,Both engineered lines derive from parental BJ-iPSC; one donor background.
+39049437,NR,ND5 VO as a representative image,"First vascular result (Fig. 1) names only representative lines; Table 1 count not in text. 11 donors (6 DB, 5 ND) is tied to Fig. 2B ROS, a later readout."
+41787093,NR,Human induced pluripotent stem cells (hiPSC) were purchased from Pluristyx,No line named and no count stated for the BVOs.
+42446805,2,Quantification of the CD31. + endothelial cell proportion across two hPSC lines,"First Syn-VO result (Fig. 2k) quantified across two lines; three lines (H1, iPSC-F, iPSC18) are listed in Materials and Procedure notes."
+42560887,NR,A total of three donors were assessed per condition,Study-wide statistics statement tied to iPS-EC experiments; BVO results (Figs. S14 to S16) give no donor count.
+32363181,2,"hiPSC-cSMC/EC, hiPSC-sSMC/EC (upper panel) and hESC-cSMC/EC, hESC-sSMC/EC","Organoid figures use H1 hESC and the group's hiPSC; 2 genetic backgrounds. Number of hiPSC lines not stated, so 2 is a lower bound."
+35661927,1,AICS-0036-006 ... WTC-mEGFP ... and AICS-0054-091 ... WTC-mTagRFPT-CAAX,Both lines and CCM3 KO clones derive from WTC; isogenic derivatives count as one. Current code 2 counted derivatives separately.
+38592587,1,Wild-type (WT) human induced pluripotent stem cells (hiPSCs) were transfected with the base editor,"CAD1 to CAD3 are base-edited clones of one WT hiPSC line; isogenic, count as one. Current code 4 counted clones."
+40463206,NR,Three iPSC lines used included: control-1 ... control-2 ... control-3,Study-wide Cell Lines statement; VO Methods and results do not tie lines to the VO readout (legends absent). Would be 3 if sole iPSC use counts as tie.
+40817680,2,"two hiPSC lines referred to as P111 and C32, were used to generate SKOs, VOs",Organoid-specific statement; VO characterization shows P111 (Fig. 3) and C32 (Fig. 4) lines of different cell origin.
+41094042,1,Data shown are from Clone A,Fig. 2 VO readout uses SCVI273 only; UKKi032-C and UKKi036-C appear only in Supplementary Fig. S2 replication. Would be 3 if supplementary replication counts.
+41344157,3,3 iPSC lines were used in 2–3 technical replicates,"Fig. 3J vascular organoid legend ties the three donor lines (WTSIi072-A, WTSIi081-A, hiPS-G1) to the readout."
+41448181,NR,Three iPSC lines used included: control-1 ... control-2 ... control-3,Same text as 40463206: study-wide Cell Lines statement not tied to VO readout. Would be 3 if sole iPSC use counts as tie.
+41501150,6,peripheral blood from 3 MMD patients and 3 HC to generate a vascular organoid model,First VO result states 3 patient and 3 control donors.
+42112650,2,The human iPSC lines (LUMC0072iCTRL01 ... and LUMC0065iCTRL08 ...) used in this study,Two control donor lines; Fig. 1 BVOs 'from human iPSC control donors'.
+42679745,6,three donors harboring the m.4263A > G mutation ... and three control individuals,Six donors (related but distinct individuals); VO sprouting readout n = 6 'in each cell line'.

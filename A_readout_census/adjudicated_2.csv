@@ -1,0 +1,49 @@
+pmid,field,value,reason
+40176124,readout_primary,Q,"Main morphology (longer thinner filaments, smaller organoids) shown in Fig 3B images, not measured"
+40176124,n_lines,NR,Four CADASIL clones made; lines used for organoids not stated
+40391105,n_lines,NR,iPSCs purchased from Cellapy; line name and number not stated
+40463206,n_lines,3,Methods: three iPSC lines used; iPSCs used only to make vessel organoids
+40516530,exposure_type,synthetic,"TF-inducible lines are the protocol, not an exposure; DAPT applied to VOs in sprouting assays"
+40478324,readout_primary,NR,Headline mosaic mEGFP intensity quantified but software or method not described
+40478324,n_lines,1,"Organoids from AICS-0036 and AICS-0054, both WTC UCSFi001 derivatives, one donor"
+40950033,readout_primary,S,VO growth curves from automated Python pixel-sum of fluorescence over all time-lapse stacks
+40996655,readout_primary,S,"Branch length from ImageJ skeleton plugin on binarized cross-sections, rule-based automated"
+41787093,readout_primary,M,Fiji macro reads intensity along a manually placed line ROI; semi-manual
+41800458,readout_primary,Q,"BVO network and endothelial integrity shown only as images (Fig 3, Fig 4f)"
+41800458,n_lines,NR,iPSC source and number of lines not stated
+41045457,include,yes,"BVO-islet assembloid with light-sheet imaging of self-organization; VASC_HYBRID, abstract only"
+41045457,exposure_type,none,Co-culture with donor islets only; no perturbation described
+41045457,patient_derived_lines,no,No disease iPSC lines mentioned
+41045457,patient_fluid_or_EV,no,"Donor islets are tissue, no patient biofluid applied"
+41045457,blinding_reported,no,Blinding not mentioned in abstract
+41071880,n_lines,3,Methods: three independent iPS cell lines used in our experiments
+41184550,readout_primary,Q,Vascular formation defects shown as images (Fig 5g); ML applies to transcriptomes only
+41184550,n_lines,NR,Only healthy human iPSCs stated; line identity and number not given
+41447524,include,yes,"Protocol with new data (VO size quantification, network images); only one panel reprinted"
+41447524,readout_primary,Q,Vascular network formation shown as images; quantification limited to VO size
+41447524,exposure_type,none,Characterization only; inducible TF lines are the method itself
+41447524,patient_derived_lines,no,BJ273 healthy fibroblast-derived iPSCs
+41447524,patient_fluid_or_EV,no,No patient biofluid used
+41447524,n_lines,1,"Key resources list one parental line, BJ273-iPSCs"
+41447524,blinding_reported,no,No blinding statement
+41501150,n_lines,6,"Organoids generated from 3 MMD patients and 3 healthy controls, one iPSC line each"
+41866288,exposure_type,genetic+patient_material+synthetic,"SSc iPSC lines, SSc serum and IgG, plus bosentan and DAPT drug treatments"
+42127698,include,no,R2: abstract never states vascular organoids are human PSC-derived; no full text
+42127698,readout_primary,,"Not applicable, record excluded"
+42127698,exposure_type,,"Not applicable, record excluded"
+42127698,patient_derived_lines,,"Not applicable, record excluded"
+42127698,patient_fluid_or_EV,,"Not applicable, record excluded"
+42127698,n_lines,,"Not applicable, record excluded"
+42127698,blinding_reported,,"Not applicable, record excluded"
+42289232,readout_primary,Q,Abstract reports immunofluorescence network disruption only; no quantification mentioned
+42289232,n_lines,NR,Three shRNA clones of one unnamed parental line; independent lines or donors not stated
+42290975,n_lines,1,"H9 and its AAVS1-EGFP derivative are one ESC line, not independent"
+42446805,exposure_type,synthetic,"SU5416 and HGF applied in angiogenesis assay; engineered lines are the method, not exposure"
+42446805,n_lines,3,"Materials list H1, iPSC-F, iPSC18; results reported across three hPSC lines"
+42498414,exposure_type,synthetic,PM2.5 plus transient miRNA mimic treatment; no edited or disease iPSC line
+42560887,n_lines,3,Statistics: three donors per condition unless otherwise stated; BVO section states no exception
+42679745,exposure_type,genetic+synthetic,"Mutant carrier iPSC lines; mito-Tempol, TUDCA, RU265 applied to VOs from day 7.5"
+42679745,n_lines,6,"Fig 2 legend: 3 cell lines in each group, WT and mutant"
+42806326,exposure_type,none,Characterization and transplantation only; no perturbation applied to organoid sheets
+42806326,n_lines,NR,"Main in vitro readout from cord-blood hiPSCs, number unstated; H1-GFP only for intravital imaging"
+42887499,exposure_type,synthetic,Vascularized islet organoids challenged with hypoxia and ER stress per abstract

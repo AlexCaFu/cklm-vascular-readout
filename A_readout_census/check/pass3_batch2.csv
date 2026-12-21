@@ -1,0 +1,10 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+40950033,yes,,S,no,no,1,Methods: 'Growth curves (Fig. 4d) were calculated by summation across pixel-wise averaged Z-stacks' (custom NumPy pipeline)
+40996655,yes,,M,no,no,NR,Methods: 'The skeleton plugin in Image J was used to measure the branch length'
+41268340,yes,,Q,no,no,1,Fig. 5A legend: 'Immunofluorescence staining of CD31 (green) showing M2-tri-culture exhibited greater network integrity'
+41286347,yes,,M,no,no,1,"Methods, Image based assay: 'Fluorescence intensity and organoid size were quantified using ImageJ software'"
+41613110,yes,,M,no,no,NR,"Results 2.4: BVO fluorescence 'quantified using ImageJ, measuring the average fluorescence of each image'"
+42290975,yes,,S,no,no,1,Methods 2.3.2: 'Morphological quantitative analysis of the vascular network was performed using AngioTool (v2) software'
+42327340,yes,,M,no,no,NR,Fig. 7 legend (EndMT markers in coculture): 'Colocalization was quantified using ImageJ.'
+42679745,yes,,NR,no,no,6,Fig. 1A2: 'Quantitative analysis on sprout formation assay'; quantification method not described
+42816545,yes,,NR,no,no,1,Fig. 1d: 'Quantification of the vascularized area during VSA maturation (n = 5)'; method not described

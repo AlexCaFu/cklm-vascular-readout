@@ -1,0 +1,54 @@
+pmid,field,value,reason
+30651639,exposure_type,synthetic+genetic,Diabetic medium plus CRISPR DLL4 and NOTCH3 knockout NC8 organoids quantified for basement membrane.
+30651639,n_lines,NR,Four lines used across paper; number for quantified basement membrane readout not stated.
+31554955,include,no,Nature Protocols method description; codebook R1 excludes protocol-only papers without new data.
+31554955,readout_primary,,Record excluded under R1; field not coded.
+31554955,exposure_type,,Record excluded under R1; field not coded.
+31554955,patient_derived_lines,,Record excluded under R1; field not coded.
+31554955,patient_fluid_or_EV,,Record excluded under R1; field not coded.
+31554955,n_lines,,Record excluded under R1; field not coded.
+31554955,blinding_reported,,Record excluded under R1; field not coded.
+32363181,exposure_type,none,"Organoids compared by SMC phenotype and matrix; growth factors were differentiation steps, not organoid exposures."
+33422461,include,no,EC/VSMC co-culture spheroids with no stated PSC origin; codebook R2.
+33422461,readout_primary,,Record excluded under R2; field not coded.
+33422461,exposure_type,,Record excluded under R2; field not coded.
+33422461,patient_derived_lines,,Record excluded under R2; field not coded.
+33422461,patient_fluid_or_EV,,Record excluded under R2; field not coded.
+33422461,n_lines,,Record excluded under R2; field not coded.
+33422461,blinding_reported,,Record excluded under R2; field not coded.
+34559998,n_lines,NR,Engineered hESC clones described; parental line count for vascular readout not stated in text.
+35661927,exposure_type,synthetic+genetic,CCM3 knockout mosaic organoids also treated with NSC59984 per Methods; codebook term order used.
+36458540,readout_primary,M,ImageJ JACoP colocalization on selected two-channel images; codebook places ImageJ field measurements in M.
+36480964,exposure_type,synthetic+genetic,Same content both passes; codebook term order adopted as canonical.
+37164272,readout_primary,NR,"Abstract only; absence of image quantification cannot be confirmed, method not described."
+37224015,include,no,"Abstract does not state human PSC origin of vascular organoids; inclusion criterion unmet, R2."
+37224015,readout_primary,,Record excluded under R2; field not coded.
+37224015,exposure_type,,Record excluded under R2; field not coded.
+37224015,patient_derived_lines,,Record excluded under R2; field not coded.
+37224015,patient_fluid_or_EV,,Record excluded under R2; field not coded.
+37224015,n_lines,,Record excluded under R2; field not coded.
+37224015,blinding_reported,,Record excluded under R2; field not coded.
+37468661,n_lines,1,Abstract names only H1 hESC and its engineered derivatives for organoid work.
+37689702,readout_primary,M,Fiji Vessel Analysis plugin on four selected areas per image; codebook rule for ImageJ fields.
+37689702,exposure_type,synthetic+genetic,"PFK15, CTGF and hypoxia plus isogenic mutant clones; codebook term order used."
+37802037,readout_primary,NR,"Perfusion and damage quantified; Imaris cited only for rendering, image quantification method not described."
+37802037,n_lines,NR,Three iPSC lines plus reporters listed; number used for main organoid readout not stated.
+37969757,readout_primary,Q,"Vascular networks only imaged; quantified organoid diameter is growth, not a vascular phenotype."
+38328122,exposure_type,synthetic+genetic,"AKT1 E17K edited organoids plus ARQ092, AZD5363, GDC0068 applied to organoid networks."
+38365780,readout_primary,M,ImageJ Angiogenesis Analyzer on imaged areas and vessel diameter measurements; ImageJ field rule applied.
+38365780,exposure_type,synthetic,Flow versus static culture compared for organoid growth; codebook counts mechanical as synthetic.
+38365780,n_lines,NR,hiPSC line not named or counted in available text.
+38592587,exposure_type,synthetic+genetic,Base-edited NOTCH3 organoids also treated with ROCK and pathway inhibitors days 15 to 18.
+38754427,readout_primary,NR,ImageJ statement refers to western blots; image quantification method for vascular readouts not described.
+38754427,exposure_type,synthetic+genetic,CCM1 patient lines plus CHIR versus DMSO treatment of blood vessel organoids.
+38778363,readout_primary,NR,EC layer thickness and length quantified in BVOs; measurement tool not described anywhere.
+38778363,exposure_type,synthetic+genetic,ENG+/- edited H9 BVOs also treated with TNF-alpha for apoptosis.
+38778363,n_lines,1,"BVOs from H9 and its ENG+/- clone; second clone used only in 2D, Fig S5."
+39075623,readout_primary,NR,VO diameter and immunostaining quantified; no measurement method or software stated.
+39075623,n_lines,NR,Parental hiPSC line not named or counted.
+39075623,exposure_type,synthetic+genetic,"BCL6B overexpression and knockdown lines; VOs also challenged with LPS, Fig S2G."
+39300854,readout_primary,Q,"hBVO fusion only imaged; vascular side assessed by gene expression, no image quantification."
+39300854,n_lines,1,Methods name iPSK3 only; hBVOs described as isogenic with spinal cord organoids.
+39609696,exposure_type,synthetic+genetic,Same content both passes; codebook term order adopted as canonical.
+39640585,readout_primary,Q,"Sprouting shown as phase-contrast images only; statistics cover qPCR and flow, not sprouting."
+39751990,readout_primary,NR,"Abstract only; quantification is bioluminescence, any image analysis method not described."

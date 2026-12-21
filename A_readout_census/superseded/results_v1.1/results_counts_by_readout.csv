@@ -1,0 +1,19 @@
+"readout","count","n_studies","n_reporting","median","q1","q3","min","max"
+"Q","stem cell lines",23,14,1,1,1.75,1,6
+"Q","organoids per group",23,3,15,10,17.5,5,20
+"Q","differentiations",23,2,2.5,2.25,2.75,2,3
+"M","stem cell lines",11,8,1,1,1.25,1,2
+"M","organoids per group",11,5,16,3,38,3,50
+"M","differentiations",11,3,3,3,3,3,3
+"S","stem cell lines",20,13,1,1,1,1,3
+"S","organoids per group",20,7,6,4,11,3,75
+"S","differentiations",20,4,3,3,3.25,3,4
+"P","stem cell lines",1,0,NA,NA,NA,NA,NA
+"P","organoids per group",1,0,NA,NA,NA,NA,NA
+"P","differentiations",1,0,NA,NA,NA,NA,NA
+"NR","stem cell lines",8,6,1,1,2.5,1,6
+"NR","organoids per group",8,3,10,7.5,13,5,16
+"NR","differentiations",8,0,NA,NA,NA,NA,NA
+"ALL","stem cell lines",63,41,1,1,1,1,6
+"ALL","organoids per group",63,18,9,5,16,3,75
+"ALL","differentiations",63,9,3,3,3,2,4

@@ -1,0 +1,7 @@
+pmid,final_v1,pass3,adjudicated,reason
+36458540,M,S,S,"JACoP plugin with Costes automatic threshold computes Manders coefficients for pericyte coverage: rule-based software (codebook S; clarification 2)"
+37689702,M,S,S,"Vessel density and length by Vessel Analysis Plugin in ImageJ; pericyte coverage method not stated; most advanced method for the main phenotype is automated"
+37802037,NR,S,S,"Intravital imaging: dextran-positive and human CD31-positive vessel area analyzed with NoviSight software (Methods); Imaris was used for rendering only"
+40996655,S,M,S,"AnalyzeSkeleton plugin in ImageJ measured branch length on investigator-selected cross sections; automated measurement, so S under clarification 2"
+41268340,M,Q,Q,"Fig 6 legend: CD31 network shown by immunofluorescence only; the quantified vascular readouts are RT-qPCR and western blot; ImageJ semi-quantification in Methods 2.8.3 concerns neurons"
+42816545,M,NR,NR,"Fig 1d quantifies vascularized area (n = 5) but no method is given; the ImageJ statement covers mean intensity and cell counts only"

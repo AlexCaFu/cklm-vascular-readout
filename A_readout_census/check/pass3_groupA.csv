@@ -1,0 +1,13 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+32333836,yes,,Q,no,no,NR,"Figure 3A: ""Representative images of vascular capillary organoids using light microscopy""; viral RNA by qRT-PCR only"
+34559998,yes,,Q,no,no,NR,"Results: ""dense, interpenetrating CDH5 + vascular networks"" shown by confocal micrographs, not quantified"
+35661927,yes,,S,no,no,2,"Methods: ""Data were analyzed with the Harmony High-Content Imaging and Analysis Software"" (Operetta CLS)"
+35709328,yes,,S,no,no,NR,"Methods 2.9: ""the Coloc2 method was applied to find the Pearson's Correlation Co-efficient"""
+38365780,yes,,S,no,no,1,"Methods: ""analysed using the Angiogenesis Analyzer plugin with default settings""; Imaris surfaces for BVO vessels"
+38592587,yes,,NR,no,no,4,"Fig 3D: ""CD31 + blood vessel diameters in WT and Notch3 mutant hBVOs""; no measurement method stated"
+38754427,yes,,M,yes,no,1,"Methods: ""NIS Elements version 5.41 software was used for image analysis""; lumen perimeter and diameter"
+39640585,yes,,Q,no,no,1,"Fig 1E: ""Inverted phase contrast images of VI-BVOs on day 3 after embedding""; sprouting not quantified"
+39760384,yes,,Q,no,no,NR,"Results: ""the vascular networks were analyzed with whole-mount immunofluorescence microscopy""; no network quantification"
+39940638,yes,,M,yes,no,1,"Methods: ""images were then analyzed manually in a blinded manner... using the QuPath 0.5.1 software"""
+40463206,yes,,S,no,no,3,"Quantification: ""vascular network parameters were calculated with Imaris software with the 'Neurofilament' module"""
+41800458,yes,,Q,no,no,1,"Fig 3c: ""3D reconstruction of CD31-stained BVOs reveals a dense, well-branched... vascular network""; not quantified"

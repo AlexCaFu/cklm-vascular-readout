@@ -1,0 +1,12 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+30651639,yes,,M,no,no,NR,Methods: Col IV coats around cross-sectioned luminal structures were measured in thickness (FIJI)
+32363181,yes,,M,no,no,2,Fig 6B legend: Number and length of the sprouts were quantified using imageJ software
+39075623,yes,,NR,no,no,NR,"Fig 3B/D: Statistical analysis of the diameter of VOs; quantification of PDGFRb and Col IV, method not described"
+40478324,yes,,M,no,no,NR,Fig 1E: total numbers of sufficiently sprouted networks and vascular aggregates with insufficient sprouting
+40516530,yes,,Q,no,no,1,Fig 1F: VOs contained iECs organized into CD31+ vascular networks (images only)
+40710334,yes,,NR,no,no,10,Results 3.2/Fig 7: Quantitative analysis of the CD31-positive area; method not described
+41071880,yes,,S,no,no,NR,Fig 1E-G: Results from Angiotool analysis of vascular networks at day 25
+41184550,yes,,Q,no,no,NR,Suppl Fig 5a: forming vascular network-like structures as early as Day 6
+41344157,yes,,NR,no,no,3,Fig 3J: organoids exhibiting two times more CD31+ vessels; method not described
+42232747,yes,,S,no,no,1,"Methods 4.7: junction number, vessel density, and vessel length were quantified using AngioTool"
+42806326,yes,,S,no,no,NR,Methods: images processed using Imaris 10.2 and analyzed using the Filaments function

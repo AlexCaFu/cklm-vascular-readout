@@ -1,0 +1,8 @@
+"quantity","k","n","pct","lo","hi","note"
+"automated image analysis, all full-text studies",18,61,29.5,19.6,41.9,""
+"automated image analysis, full-text studies not coded from a preprint",16,58,27.6,17.8,40.2,"preprint records among full-text studies: 3"
+"automated image analysis if PMID 36458540 (colocalization plugin, coded Q by both other models) were not automated",17,61,27.9,18.2,40.2,""
+"blinding reported, any experiment",4,61,6.6,2.6,15.7,""
+"blinding reported for an organoid readout",2,61,3.3,0.9,11.2,"PMID 40391105 and 39346547 state blinding for animal or clinical experiments only"
+"patient serum, plasma or vesicles applied, full-text studies",0,61,0,0,5.9,"both studies with patient material were coded from the abstract"
+"patient serum, plasma or vesicles applied, abstract-only studies",2,30,6.7,1.8,21.3,""

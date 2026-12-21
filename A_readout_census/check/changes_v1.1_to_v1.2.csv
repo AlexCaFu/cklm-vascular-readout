@@ -1,0 +1,6 @@
+pmid,field,v1_1,v1_2,reason
+40909548,include,yes,no,"Duplicate report: bioRxiv preprint of PMID 41184550 (Nat Methods 2026), which is retained with its full text. Found by the pre-submission review of 21 November 2026."
+40463206,include,yes,no,"Duplicate report: bioRxiv preprint of PMID 41448181 (Cell Stem Cell 2026), which is retained with its full text."
+39209948,include,yes,no,"Duplicate report: journal version (Nat Biomed Eng 2024) of bioRxiv preprint PMID 37333196. The journal record had no full text in the census, so the study is retained under PMID 37333196, whose full text was coded."
+35709328,readout_primary,S,M,"Full text: 'ROIs were drawn around 5 distinct separate sectioned organoids'; colocalization measured inside regions drawn by the investigator, and no automatic threshold is stated. The v1.1 adjudication reason (automatic-threshold colocalization) is not supported by the text. Clarification rule: user-drawn regions are M."
+41787093,readout_primary,S,M,"Full text: 'a 10-pixel-wide line region of interest (ROI) was consistently placed through the organoid'; intensity read along a line placed by the investigator. Clarification rule: hand-placed lines are M."

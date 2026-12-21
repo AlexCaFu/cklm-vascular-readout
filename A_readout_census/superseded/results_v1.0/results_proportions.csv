@@ -1,0 +1,14 @@
+"quantity","k","n","denominator","pct","lo","hi"
+"Readout Q (images only, no quantification)",21,65,"included studies with full text",32.3,22.2,44.4
+"Readout M (manual or semi-manual morphometry)",19,65,"included studies with full text",29.2,19.6,41.2
+"Readout S (automated segmentation, few features)",14,65,"included studies with full text",21.5,13.3,33
+"Readout P (high-content profiling or machine learning)",1,65,"included studies with full text",1.5,0.3,8.2
+"Readout NR (method not described)",10,65,"included studies with full text",15.4,8.6,26.1
+"Automated readout (S or P)",15,65,"included studies with full text",23.1,14.5,34.6
+"Blinding reported",4,65,"included studies with full text",6.2,2.4,14.8
+"Organoids per group stated",18,65,"included studies with full text",27.7,18.3,39.6
+"Number of lines stated",46,65,"included studies with full text",70.8,58.8,80.4
+"One stem cell line only",30,46,"full-text studies stating lines",65.2,50.8,77.3
+"Patient-derived iPSC lines",15,96,"all included studies",15.6,9.7,24.2
+"Patient serum, plasma or vesicles applied",2,96,"all included studies",2.1,0.6,7.3
+"Synthetic exposure",68,96,"all included studies",70.8,61.1,79

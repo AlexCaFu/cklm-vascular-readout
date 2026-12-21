@@ -1,0 +1,4 @@
+"field","n","percent_agreement","kappa","lo","hi"
+"inclusion",168,96.4,0.927,0.869,0.984
+"readout category (both included)",94,78.7,0.709,0.597,0.821
+"readout category (both included, full text)",64,73.4,0.639,0.492,0.786

@@ -1,0 +1,12 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+35506651,yes,,S,no,no,1,"Results, Fig 1-S1E: 'we used the Angiotool software ... for quantitative vessel analysis'"
+36697403,yes,,Q,no,no,1,"Results, Fig S1B: 'Vascular structure of BVOs consists of endothelial cells' (images only)"
+37969757,yes,,Q,no,no,1,"Data analysis, Fig 4A: 'vessel organoids exhibited robust vasculogenesis and complex vascular structures expressing CD31'"
+39300854,no,R3,,no,no,1,Discussion: 'main assessment was based on the gene expression. The vascularization structure was not assessed'
+39346547,yes,,NR,no,no,1,"Results, Fig 5A-C: 'reduced the number of CD31+ endothelial cells and disrupted vessel integrity'"
+39609696,yes,,M,no,no,1,"Methods, VOs and treatment: 'Neovascular sprouting was quantified using ImageJ'"
+40275401,no,R3,,no,no,1,"Results, Fig 3A: 'Immunostaining of Endothelial and Vascular differentiation markers CD31, ZO-1 and VE-Cadherin' (replated cells; EV source)"
+41447524,yes,,Q,no,no,NR,"Expected outcomes, Fig 4B: 'Whole-mount immunofluorescence staining of VOs ... reveals extensive vascular network formation'"
+41501150,yes,,Q,no,no,6,"Results, Fig 4A: 'MMD-derived vascular organoids exhibited a denser and more extensive vascular network'"
+42112650,yes,,Q,no,no,2,Fig 4 legend: 'Whole-mount confocal imaging of blood vessel organoids cultures under normoxic and chronic hypoxic'
+42240969,yes,,M,no,no,NR,Methods 2.8: 'maximum diameter was quantitatively analyzed using ImageJ software'

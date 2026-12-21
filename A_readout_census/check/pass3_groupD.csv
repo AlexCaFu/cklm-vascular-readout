@@ -1,0 +1,13 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+37333196,yes,,Q,no,no,1,Results Fig. 5d: 'unveiled sub-cellular resolution morphological details across multiple vessel organoid samples'; no vessel-organoid quantification
+38328122,yes,,P,no,no,NR,Methods: 'we applied VesSAP to CD31+ images'; Results: 'machine learning-based computational methods' segmenting vessel tubes
+38775849,yes,,Q,no,no,1,Fig. 3 legend: 'Representative immunofluorescent images of hPSCs undergoing 3D suspension-endothelial differentiation'; networks not quantified
+39049437,yes,,Q,no,no,11,Fig. 2 legend: 'Enhanced ROS production in DB-VOs is represented by confocal imaging live'; quantified by flow cytometry
+39682704,yes,,Q,no,no,NR,Results 3.2: 'Confocal imaging revealed a mesh-like CD31 expression surrounded by phalloidin'; no quantification
+40176124,yes,,Q,no,no,NR,"Results Fig. 3B: 'vascular filaments were longer and thinner, and the final vascular organoids were smaller'"
+41094042,yes,,Q,no,no,3,Results Fig. 3f: 'Whole-mount staining of sprouting fibrinogen vascular organoids indicates development of vascular structures'
+41448181,yes,,S,no,no,3,Quantification: 'vascular network parameters were calculated with Imaris software with the Neurofilament module'
+41787093,yes,,S,no,no,NR,"Methods: 'quantified using a custom endothelial-pericyte line intensity analysis, developed in Fiji (ImageJ) macro language'"
+42446805,no,R1,NR,no,no,NR,"Results: 'This protocol enables the generation of VOs'; anticipated results, step-by-step protocol without new data"
+42560887,yes,,Q,no,no,NR,"Results: 'Drug-treated BVOs also exhibited more mature vascular networks, with CD144 and PDGFRB staining' (Figure S16)"
+42903721,yes,,S,no,no,1,"Key resources: 'software, algorithms Angiotool (v 0.6a) Zudaire et al., 2011'; Fig. 1E vessel length, density, junctions"

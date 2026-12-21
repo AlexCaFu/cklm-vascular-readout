@@ -1,0 +1,11 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence
+34440805,yes,,S,no,no,1,"Methods 2.8: ""organoids were immunostained by CD31 antibody and the images were analyzed using AngioTool software"""
+36458540,yes,,S,no,no,1,"Methods, colocalization: ""ImageJ with JACop plugin to calculate Manders' overlap coefficient"" with Costes' automatic threshold"
+37689702,yes,,S,no,no,1,"Methods: ""Vessel density and length were quantified using Vessel Analysis Plugin on ImageJ (Fiji)"""
+37802037,yes,,S,no,no,1,"Methods, intravital imaging analysis: ""dextran-positive area and human CD31-positive area were analyzed using NoviSight software"""
+38778363,yes,,NR,no,no,2,"Fig 4C/4F: ""Length of ECs after embedding compared to WT- and ENG+/- -BVOs. (n = 21)""; no measurement method described"
+39930472,yes,,S,no,no,1,"Methods, hVO morphology: ""binarized with ImageJ... analyzed using the AngioTool plug-in"""
+40391105,yes,,Q,yes,no,NR,"Fig 3E: ""whole-mount immunofluorescence... VNs exhibited a highly branched and connected CD31+ endothelial network""; no image quantification"
+40585969,yes,,S,no,no,1,"Methods: ""GFP-labeled vasculature was analyzed using AngioTool... measures cumulative vessel length in pixels"""
+40817680,yes,,Q,no,no,2,"Fig 4d: ""Representative immunofluorescence microscopy images... NG2+ cells encircled CD31+ cells""; no image quantification"
+40909548,yes,,Q,no,no,1,"Results Fig 5g: ""failures in vascular formation and abnormal distribution patterns in BVOs""; light sheet images, not quantified"

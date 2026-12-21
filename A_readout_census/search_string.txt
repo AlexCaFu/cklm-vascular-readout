@@ -1,0 +1,1 @@
+("blood vessel organoid"[tiab] OR "blood vessel organoids"[tiab] OR "vascular organoid"[tiab] OR "vascular organoids"[tiab] OR "vessel organoids"[tiab] OR "vessel organoid"[tiab]) AND ("2018/01/01"[dp] : "2026/11/17"[dp])

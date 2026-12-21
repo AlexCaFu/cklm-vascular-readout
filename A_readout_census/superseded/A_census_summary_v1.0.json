@@ -1,0 +1,47 @@
+{
+ "records": 168,
+ "excluded": 72,
+ "excl_reasons": {
+  "R2": 17,
+  "R1": 48,
+  "R3": 6,
+  "R4": 1
+ },
+ "included": 96,
+ "included_fulltext": 65,
+ "readout_ft": {
+  "S": 14,
+  "M": 19,
+  "NR": 10,
+  "Q": 21,
+  "P": 1
+ },
+ "readout_all": {
+  "NR": 39,
+  "S": 14,
+  "M": 19,
+  "Q": 23,
+  "P": 1
+ },
+ "lines_median": 1.0,
+ "lines_range": [
+  1,
+  6
+ ],
+ "organoids_median": 9.0,
+ "organoids_range": [
+  3,
+  75
+ ],
+ "unresolved": [],
+ "years": {
+  "2019": 1,
+  "2020": 2,
+  "2021": 2,
+  "2022": 3,
+  "2023": 8,
+  "2024": 17,
+  "2025": 27,
+  "2026": 36
+ }
+}

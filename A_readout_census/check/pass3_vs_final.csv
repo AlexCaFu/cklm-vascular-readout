@@ -1,0 +1,20 @@
+pmid,include,exclusion_reason,readout_primary,blinding_reported,patient_fluid_or_EV,n_lines,evidence,include_final,readout_primary_final,blinding_reported_final,patient_fluid_or_EV_final,n_lines_final,auto3,autoF
+34440805,yes,,S,no,no,1,"Methods 2.8: ""organoids were immunostained by CD31 antibody and the images were analyzed using AngioTool software""",yes,S,no,no,1,True,True
+36458540,yes,,S,no,no,1,"Methods, colocalization: ""ImageJ with JACop plugin to calculate Manders' overlap coefficient"" with Costes' automatic threshold",yes,M,no,no,1,True,False
+37689702,yes,,S,no,no,1,"Methods: ""Vessel density and length were quantified using Vessel Analysis Plugin on ImageJ (Fiji)""",yes,M,no,no,1,True,False
+37802037,yes,,S,no,no,1,"Methods, intravital imaging analysis: ""dextran-positive area and human CD31-positive area were analyzed using NoviSight software""",yes,NR,no,no,NR,True,False
+38778363,yes,,NR,no,no,2,"Fig 4C/4F: ""Length of ECs after embedding compared to WT- and ENG+/- -BVOs. (n = 21)""; no measurement method described",yes,NR,no,no,1,False,False
+39930472,yes,,S,no,no,1,"Methods, hVO morphology: ""binarized with ImageJ... analyzed using the AngioTool plug-in""",yes,S,no,no,1,True,True
+40391105,yes,,Q,yes,no,NR,"Fig 3E: ""whole-mount immunofluorescence... VNs exhibited a highly branched and connected CD31+ endothelial network""; no image quantification",yes,Q,yes,no,NR,False,False
+40585969,yes,,S,no,no,1,"Methods: ""GFP-labeled vasculature was analyzed using AngioTool... measures cumulative vessel length in pixels""",yes,S,no,no,1,True,True
+40817680,yes,,Q,no,no,2,"Fig 4d: ""Representative immunofluorescence microscopy images... NG2+ cells encircled CD31+ cells""; no image quantification",yes,Q,no,no,2,False,False
+40909548,yes,,Q,no,no,1,"Results Fig 5g: ""failures in vascular formation and abnormal distribution patterns in BVOs""; light sheet images, not quantified",yes,Q,no,no,1,False,False
+40950033,yes,,S,no,no,1,Methods: 'Growth curves (Fig. 4d) were calculated by summation across pixel-wise averaged Z-stacks' (custom NumPy pipeline),yes,S,no,no,1,True,True
+40996655,yes,,M,no,no,NR,Methods: 'The skeleton plugin in Image J was used to measure the branch length',yes,S,no,no,3,False,True
+41268340,yes,,Q,no,no,1,Fig. 5A legend: 'Immunofluorescence staining of CD31 (green) showing M2-tri-culture exhibited greater network integrity',yes,M,no,no,1,False,False
+41286347,yes,,M,no,no,1,"Methods, Image based assay: 'Fluorescence intensity and organoid size were quantified using ImageJ software'",yes,M,no,no,1,False,False
+41613110,yes,,M,no,no,NR,"Results 2.4: BVO fluorescence 'quantified using ImageJ, measuring the average fluorescence of each image'",yes,M,no,no,2,False,False
+42290975,yes,,S,no,no,1,Methods 2.3.2: 'Morphological quantitative analysis of the vascular network was performed using AngioTool (v2) software',yes,S,no,no,1,True,True
+42327340,yes,,M,no,no,NR,Fig. 7 legend (EndMT markers in coculture): 'Colocalization was quantified using ImageJ.',yes,M,no,no,NR,False,False
+42679745,yes,,NR,no,no,6,Fig. 1A2: 'Quantitative analysis on sprout formation assay'; quantification method not described,yes,NR,no,no,6,False,False
+42816545,yes,,NR,no,no,1,Fig. 1d: 'Quantification of the vascularized area during VSA maturation (n = 5)'; method not described,yes,M,no,no,1,False,False
