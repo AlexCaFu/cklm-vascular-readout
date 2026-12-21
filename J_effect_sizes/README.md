@@ -1,0 +1,7 @@
+# Analysis J: standardized differences from published organoid source data (8 December 2026)
+Purpose: replace the assumed standardized difference of 0.8 in the power analysis with values observed in published blood vessel organoid data.
+Search: the 61 full-text census studies (PubMed Central); 4 reported group statistics in their text, none usable (J1). Open-access supplementary tables were downloaded from the PubMed Central open-data bucket (pmc-oa-opendata.s3.amazonaws.com; supp_manifest.csv lists 25 files with SHA-256). One study gave replicate-level morphometry: Nat Commun 2023;14:5552 (doi:10.1038/s41467-023-41326-2, CC BY), source data file 41467_2023_41326_MOESM10_ESM.xlsx.
+J2_extract_effects.py: Hedges g with 95% CI for 13 contrasts (glycolysis inhibition with PFK15 or AZ67, hypoxia 24 h) on pericyte coverage, vessel density, vessel length and collagen IV basement membrane thickness. The source data give fields or sections, not organoids (legends: 6 to 7 organoids per group from three preparations), so fields are the units; the organoid of each value is not given.
+J3_power_from_published_effects.R: donors per class for 80% power with the exact formula of D_power_batch_sensitivity.R, after conversion to the total-variance scale (|g| x sqrt(1 - donor share)).
+Not yet obtained: Source Data Fig. 4 of Wimmer et al. 2019 (basement membrane in diabetic organoids), which is on the publisher's server only.
+Status: written and run by claude-opus-5-5; not yet rerun by an author; reported in the manuscript (power paragraph, Supplementary Methods S14).

@@ -1,0 +1,6 @@
+contrast,beta_2017_2020,lo,hi,beta_2021_2023,lo,hi,pooled_beta,pooled_lo,pooled_hi,cochran_Q,Q_p,I2_pct,pooled_hi_below_0.07,pooled_lo_above_0.07
+Per lipid-free CKM stage,0.106,0.084,0.128,0.104,0.081,0.127,0.105,0.089,0.121,0.015,0.901,0,False,True
+Per additional lipid-free CKLM axis,0.119,0.095,0.142,0.113,0.094,0.132,0.115,0.101,0.13,0.142,0.706,0,False,True
+MASLD vs no MASLD,0.251,0.206,0.296,0.235,0.185,0.285,0.244,0.21,0.277,0.22,0.639,0,False,True
+Steatosis by CAP alone vs none,0.247,0.202,0.292,0.231,0.186,0.276,0.239,0.207,0.271,0.245,0.621,0,False,True
+CKD (KDIGO moderate or higher) vs none,0.011,-0.043,0.065,0.026,-0.04,0.092,0.017,-0.025,0.059,0.121,0.728,0,True,False

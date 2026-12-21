@@ -1,0 +1,14 @@
+source_sheet,endpoint,contrast,legend_unit,n_ctrl_values,n_exp_values,mean_ctrl,sd_ctrl,mean_exp,sd_exp,hedges_g,g_lo,g_hi,cv_ctrl
+Figure 4,Pericyte coverage (%),PFK15 vs control,"6 BVOs per group, 3 preparations",11,11,35.9279,10.1929,19.477,6.6758,-1.8369,-2.8334,-0.8404,0.2837
+Figure 4,Vessel density (%),PFK15 vs control,"6 BVOs per group, 3 preparations",54,50,11.2018,7.7092,5.0677,3.1558,-1.0196,-1.4284,-0.6107,0.6882
+Figure 4,Vessel length (%),PFK15 vs control,"6 BVOs per group, 3 preparations",54,50,1.5588,0.935,0.7592,0.4785,-1.0566,-1.4672,-0.646,0.5998
+Figure 5,Pericyte coverage (%),AZ67 1 uM vs control,"7 BVOs per group, 3 preparations",15,15,37.8307,7.3823,21.7121,4.8766,-2.5068,-3.4632,-1.5505,0.1951
+Figure 5,Vessel density (%),AZ67 1 uM vs control,"7 BVOs per group, 3 preparations",64,64,8.4028,3.5122,5.8797,2.9856,-0.7695,-1.1285,-0.4104,0.418
+Figure 5,Vessel length (%),AZ67 1 uM vs control,"7 BVOs per group, 3 preparations",58,64,3.7805,1.3419,2.8767,1.3155,-0.6762,-1.0416,-0.3109,0.355
+Figure 5,Pericyte coverage (%),AZ67 0.5 uM vs control,"7 BVOs per group, 3 preparations",15,13,37.8307,7.3823,29.4636,4.8265,-1.2829,-2.0981,-0.4677,0.1951
+Figure 5,Vessel density (%),AZ67 0.5 uM vs control,"7 BVOs per group, 3 preparations",64,52,8.4028,3.5122,7.2148,3.5537,-0.3343,-0.7027,0.0342,0.418
+Figure 5,Vessel length (%),AZ67 0.5 uM vs control,"7 BVOs per group, 3 preparations",58,52,3.7805,1.3419,3.4137,1.4985,-0.2569,-0.6327,0.119,0.355
+Supplementary Fig. 5,Pericyte coverage (%),Hypoxia 24 h vs normoxia,see legend,10,11,33.7965,3.0841,22.9409,5.1138,-2.4382,-3.5683,-1.3081,0.0913
+Supplementary Fig. 5,Vessel density (%),Hypoxia 24 h vs normoxia,see legend,36,44,6.5915,2.0774,4.2308,1.5066,-1.3095,-1.7944,-0.8245,0.3152
+Supplementary Fig. 5,Vessel length (%),Hypoxia 24 h vs normoxia,see legend,36,44,3.8121,1.1075,2.5812,0.8201,-1.2701,-1.7525,-0.7876,0.2905
+Supplementary Fig. 7,Collagen IV (basement membrane) thickness (um),PFK15 vs control,see legend,82,78,2.8126,0.8622,2.3735,0.652,-0.5697,-0.8859,-0.2535,0.3066

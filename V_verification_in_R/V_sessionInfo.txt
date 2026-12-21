@@ -1,0 +1,29 @@
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+[1] C
+
+time zone: Europe/Berlin
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] pROC_1.18.5         glmnet_4.1-8        coin_1.4-3         
+[4] survival_3.5-8      metafor_4.4-0       numDeriv_2016.8-1.1
+[7] metadat_1.2-0       Matrix_1.6-5       
+
+loaded via a namespace (and not attached):
+ [1] nlme_3.1-164      TH.data_1.1-2     zoo_1.8-12        plyr_1.8.9       
+ [5] libcoin_1.0-10    stats4_4.3.3      modeltools_0.2-23 grid_4.3.3       
+ [9] MASS_7.3-60.0.1   foreach_1.5.2     mvtnorm_1.2-4     compiler_4.3.3   
+[13] multcomp_1.4-25   mathjaxr_1.6-0    codetools_0.2-19  sandwich_3.1-0   
+[17] Rcpp_1.0.12       lattice_0.22-5    parallel_4.3.3    splines_4.3.3    
+[21] shape_1.4.6       tools_4.3.3       matrixStats_1.2.0 iterators_1.0.14 

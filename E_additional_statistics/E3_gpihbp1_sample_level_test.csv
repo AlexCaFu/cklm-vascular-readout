@@ -1,0 +1,2 @@
+comparison,n_cultured_samples,n_transplanted_samples,min_cells_per_sample,cultured_range_pct,transplanted_range_pct,test,U,exact_two_sided_p
+"GPIHBP1 detection, transplanted vs cultured organoid endothelium, samples as units",8,3,100,0.0 to 1.2,55.0 to 61.0,"Wilcoxon rank-sum, exact",24.0,0.0121

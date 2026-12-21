@@ -1,0 +1,3 @@
+outcome,n_studies,events,test,statistic,value,lo,hi,p
+"automated readout (S or P), full-text studies",61,18,"Cochran-Armitage trend, permutation (200,000 draws, seed 20261120), two-sided as twice the smaller tail",,,,,0.979
+"automated readout (S or P), full-text studies",61,18,"logistic regression, odds ratio per publication year",OR,0.987,0.715,1.362,0.9352

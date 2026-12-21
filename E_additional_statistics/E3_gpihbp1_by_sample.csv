@@ -1,0 +1,15 @@
+setting,condition,sample,n_endothelial_cells,k_detected_reconstructed_from_pct,pct,wilson_lo,wilson_hi
+cultured,Control,Control1,3497,7,0.2,0.1,0.41
+cultured,Control,Control2,1145,5,0.44,0.19,1.02
+cultured,Inflammatory,Inflammatory1,1277,6,0.47,0.22,1.02
+cultured,Inflammatory,Inflammatory2,569,7,1.23,0.6,2.52
+cultured,Inflammatory,Inflammatory3,685,3,0.44,0.15,1.28
+cultured,Diabetic,Diabetic1,531,0,0.0,0.0,0.72
+cultured,Diabetic,Diabetic2,499,0,0.0,0.0,0.76
+cultured,Diabetic,Diabetic3,133,0,0.0,0.0,2.81
+transplanted,Transplanted,MF1_1,6,5,83.33,43.65,96.99
+transplanted,Transplanted,MF1_2,2,1,50.0,9.45,90.55
+transplanted,Transplanted,NSG_marker-pos_1,707,389,55.02,51.34,58.65
+transplanted,Transplanted,NSG_marker-pos_2,661,403,60.97,57.2,64.61
+transplanted,Transplanted,NSG_marker-pos_3,746,436,58.45,54.87,61.93
+transplanted,Transplanted,NSG,18,10,55.56,33.72,75.44

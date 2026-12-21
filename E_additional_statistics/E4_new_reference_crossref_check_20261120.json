@@ -1,0 +1,222 @@
+[
+ {
+  "doi": "10.1097/MD.0000000000037152",
+  "ok": true,
+  "title": "Association with the plasma atherogenic index with hepatic steatosis and fibrosis in the US population",
+  "authors": "Li Y, Men X, Liu Y, Jiang H, Bi C, Qu Y et al",
+  "journal": "Medicine",
+  "year": 2024,
+  "online": null,
+  "vol": "103",
+  "issue": "8",
+  "page": "e37152",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1016/j.ejim.2026.106902",
+  "ok": true,
+  "title": "Assessment and management of cardiovascular–kidney–liver metabolic-syndrome in the primary care setting: A multidisciplinary consensus statement",
+  "authors": "Kreutz R, Canbay A, Haluzik M, Januszewicz A, Mendive JM, Sarafidis P et al",
+  "journal": "European Journal of Internal Medicine",
+  "year": 2026,
+  "online": null,
+  "vol": "150",
+  "issue": null,
+  "page": "106902",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1056/NEJMoa2512761",
+  "ok": true,
+  "title": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk",
+  "authors": "Marston NA, Bergmark BA, Alexander VJ, Prohaska TA, Kang YM, Moura FA et al",
+  "journal": "N Engl J Med",
+  "year": 2026,
+  "online": null,
+  "vol": "394",
+  "issue": "5",
+  "page": "429-441",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1056/NEJMoa2610014",
+  "ok": true,
+  "title": "Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis",
+  "authors": "Watts GF, Ballantyne CM, Blanco Echevarria A, Smith J, Rosenson RS, Subramanian S et al",
+  "journal": "N Engl J Med",
+  "year": 2026,
+  "online": null,
+  "vol": "395",
+  "issue": "18",
+  "page": "1805-1817",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1038/s41581-026-01137-2",
+  "ok": true,
+  "title": "The case for cardiovascular–kidney–liver–metabolic syndrome",
+  "authors": "He JC, Lee K",
+  "journal": "Nat Rev Nephrol",
+  "year": 2026,
+  "online": [
+   [
+    2026,
+    10,
+    8
+   ]
+  ],
+  "vol": "22",
+  "issue": "12",
+  "page": "849-850",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1038/s41467-024-46150-w",
+  "ok": true,
+  "title": "Data leakage inflates prediction performance in connectome-based machine learning models",
+  "authors": "Rosenblatt M, Tejavibulya L, Jiang R, Noble S, Scheinost D",
+  "journal": "Nat Commun",
+  "year": 2024,
+  "online": [
+   [
+    2024,
+    2,
+    28
+   ]
+  ],
+  "vol": "15",
+  "issue": "1",
+  "page": "1829",
+  "updates": [],
+  "relation": [
+   "has-preprint"
+  ]
+ },
+ {
+  "doi": "10.1002/jev2.12404",
+  "ok": true,
+  "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
+  "authors": "Welsh JA, Goberdhan DCI, O'Driscoll L, Buzas EI, Blenkiron C, Bussolati B et al",
+  "journal": "J of Extracellular Vesicle",
+  "year": 2024,
+  "online": [
+   [
+    2024,
+    2,
+    7
+   ]
+  ],
+  "vol": "13",
+  "issue": "2",
+  "page": "e12404",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1186/s12889-025-22087-7",
+  "ok": true,
+  "title": "Gender disparities in the association between atherogenic index of plasma and chronic kidney disease",
+  "authors": "Wang Y, Cui J, Gao J, Liang S, Cai G, Chen X",
+  "journal": "BMC Public Health",
+  "year": 2025,
+  "online": [
+   [
+    2025,
+    3,
+    1
+   ]
+  ],
+  "vol": "25",
+  "issue": "1",
+  "page": "825",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.26599/CO.2025.9410020",
+  "ok": true,
+  "title": "Minimum Information about Organoid Research (MIOR): a framework for reproducibility, interoperability, and translation",
+  "authors": "Lou L, Wang K, Cai C",
+  "journal": "Cell Organoid",
+  "year": 2026,
+  "online": null,
+  "vol": null,
+  "issue": null,
+  "page": null,
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1161/CIR.0000000000001453",
+  "ok": true,
+  "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+  "authors": "Ndumele CE, Rodriguez F, Dixon DL, Khan SS, Mukherjee D, Bajaj M et al",
+  "journal": "Circulation",
+  "year": 2026,
+  "online": null,
+  "vol": "154",
+  "issue": "4",
+  "page": null,
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.15190/d.2026.5",
+  "ok": true,
+  "title": "Ischemic Heart Disease and the Epidemiologic Transition: Progress without Reduction in Global Burden",
+  "authors": "Nájera-Segura NS, Mora Guzmán Z, Moreno-Cabral S, Serrano Ortega MM, Zárate Ortiz C, Pérez-Campos Mayoral L et al",
+  "journal": "Discoveries",
+  "year": 2026,
+  "online": [
+   [
+    2026,
+    3,
+    31
+   ]
+  ],
+  "vol": "14",
+  "issue": "1",
+  "page": "e225",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1210/er.2018-00184",
+  "ok": true,
+  "title": "The Forgotten Lipids: Triglycerides, Remnant Cholesterol, and Atherosclerotic Cardiovascular Disease Risk",
+  "authors": "Sandesara PB, Virani SS, Fazio S, Shapiro MD",
+  "journal": "Endocrine Reviews",
+  "year": 2019,
+  "online": [
+   [
+    2018,
+    10,
+    11
+   ]
+  ],
+  "vol": "40",
+  "issue": "2",
+  "page": "537-557",
+  "updates": [],
+  "relation": []
+ },
+ {
+  "doi": "10.1016/j.phrs.2019.104413",
+  "ok": true,
+  "title": "A new dawn for managing dyslipidemias: The era of rna-based therapies",
+  "authors": "Macchi C, Sirtori C, Corsini A, Santos R, Watts G, Ruscica M",
+  "journal": "Pharmacological Research",
+  "year": 2019,
+  "online": null,
+  "vol": "150",
+  "issue": null,
+  "page": "104413",
+  "updates": [],
+  "relation": []
+ }
+]

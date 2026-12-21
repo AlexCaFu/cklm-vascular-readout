@@ -1,0 +1,6 @@
+Claims the code supports (manuscript v5, 20 November 2026):
+1. Census: 168 records, 94 included, 63 with full text; automated image quantification 21/63 (33.3%, Wilson 95% CI 22.9 to 45.6); blinding 4/63; one donor line 32/41; synthetic exposure 66/94; patient material 2/94 (2.1%, 0.6 to 7.4); kappa 0.93 inclusion, 0.64 readout; odds ratio per publication year 0.98 (0.72 to 1.33); second-model recoding: readout agreement 56/63, kappa 0.85 (0.74 to 0.95), 17/63 automated.
+2. NHANES 2017 to March 2020 (n = 3,318) and August 2021 to August 2023 (n = 2,460), fasting subsample weights: AIP rises 0.11 per CKM stage defined without lipid criteria; 0.25 higher with MASLD; 0.01 with chronic kidney disease; pooled CKD contrast 0.017 (-0.025 to 0.059). Secondary: AIP 0.73 SD higher with MASLD; 0.13 per SD of CAP and 0.03 per SD of log albuminuria in a joint model.
+3. Transcriptomes: GPIHBP1 detected in 0.3% of control cultured organoid endothelial cells, none of 1,163 diabetic cells, 58.1% of 2,140 endothelial cells after transplantation; exact Wilcoxon p 0.012 with samples as units.
+4. Classifier: AUC 0.99 with cells held out, 0.75 with whole samples held out, rank 2 of 10 labelings, exact p 0.2.
+5. Power: 14 donors per class at 30% between-batch variance, 12 at 10%.
