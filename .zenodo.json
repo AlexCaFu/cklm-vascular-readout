@@ -1,0 +1,54 @@
+{
+  "title": "cklm-vascular-readout: analyses for 'Human vascular organoids to test serum effects on pericyte coverage in cardiovascular-kidney-liver-metabolic (CKLM) syndrome'",
+  "upload_type": "software",
+  "version": "1.6.2",
+  "creators": [
+    {
+      "name": "Nájera-Segura, Nahui Samanta"
+    },
+    {
+      "name": "Serrano-Ortega, María Magdalena"
+    },
+    {
+      "name": "Pérez-Campos, Eduardo"
+    },
+    {
+      "name": "Núñez Moreno, René"
+    },
+    {
+      "name": "Núñez Durán, Salvador"
+    },
+    {
+      "name": "Moreno-Cabral, Sonia"
+    },
+    {
+      "name": "Hernández-Huerta, María Teresa"
+    },
+    {
+      "name": "Cabrera-Fuentes, Hector A.",
+      "orcid": "0000-0002-8502-7098"
+    }
+  ],
+  "description": "Analysis code, protocols and result tables for a Hypothesis and Theory article on human vascular organoid models in cardiovascular-kidney-liver-metabolic syndrome: a PubMed census of readout practice, NHANES survey analyses of the atherogenic index of plasma, a lipid-uptake gene panel across public bulk and single-cell organoid data, a classifier validated with samples held out, and a power projection. No third-party data are redistributed. Version 1.6.2 adds the update search of 21 December 2026, the coding of all 74 full-text studies verified by the authors, the regenerated Figures 1, 2 and 4 with GTEx release v11, and dated labels on the internal review records.",
+  "license": "MIT",
+  "keywords": [
+    "blood vessel organoids",
+    "cardiovascular-kidney-metabolic syndrome",
+    "atherogenic index of plasma",
+    "NHANES",
+    "single-cell RNA sequencing",
+    "scoping census"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14002044",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.cell.2025.03.037",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
