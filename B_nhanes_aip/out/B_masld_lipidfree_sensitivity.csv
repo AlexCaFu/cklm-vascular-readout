@@ -1,0 +1,3 @@
+"model","term","beta","lo","hi","p"
+"AIP, steatosis (CAP >= 302) vs none, adjusted lipid-free stage>=2","sld_anyTRUE",0.246810910423881,0.202094782952988,0.291527037894773,1.64503673537753e-10
+"AIP, MASLD with lipid-free cardiometabolic criterion vs not, adjusted lipid-free stage>=2","masld_noLipTRUE",0.250108761753033,0.204892872521443,0.295324650984624,1.5815051234612e-10

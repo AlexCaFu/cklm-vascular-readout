@@ -1,0 +1,11 @@
+item,what was done,consequence
+CKM stage 3,"Coronary calcium, cardiac biomarkers and predicted CVD risk not used; stage 3 = very high KDIGO risk only",Stage 3 underestimated; stages 3 and 4 combined
+CKM stage 4,"Self-reported CHD, angina, MI, heart failure, stroke; no PAD or atrial fibrillation",Stage 4 underestimated
+CKD,Single eGFR and ACR measurement; no 3-month persistence,CKD misclassification
+Hypertension,Mean oscillometric BP >= 130/80 or current medication (ACC/AHA 2017); advisory gives no threshold,Definition choice
+MASLD,HDL < 40/50 mg/dL and BP >= 130/80 as cardiometabolic criteria; lipid-lowering treatment not used; Rinella uses <= and 130/85,"Minor; 863 of 864 MASLD cases meet a non-lipid criterion (2017-2020 sample, recomputed)"
+Steatosis,CAP >= 302 dB/m (Eddowes 2019 Youden cutoff for S>=1),Choice of cutoff
+Alcohol,"g/week from ALQ121 frequency and ALQ130 drinks, 14 g per drink; categories 9 and 10 mapped to 4.5 and 1.5 per year",Approximation
+Lipid circularity,Stage 2 includes TG >= 135 mg/dL; lipid-free staging and lipid-free axes added as primary for inference,Addressed
+2021-2023 cycle,"Variables renamed: LBXTLG to LBXTR, WTSAF2YR, BPQ150 for BP medication",Mapped in code
+Apolipoprotein B,"Not available in the 2017-2020 files (P_APOB not found, HTTP 404)",Sensitivity limited to remnant cholesterol

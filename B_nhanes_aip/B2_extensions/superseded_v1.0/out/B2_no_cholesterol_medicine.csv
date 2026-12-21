@@ -1,0 +1,4 @@
+"model","term","beta","lo","hi","p","n","note","variable"
+"AIP, MASLD vs not, no prescribed cholesterol medicine","masldTRUE",0.248483465622835,0.200436218061908,0.296530713183762,5.33617506327813e-10,2588,"","BPQ100D"
+"AIP, CKD vs not, no prescribed cholesterol medicine","ckdTRUE",-0.0239412920028732,-0.0790178872468035,0.0311353032410571,0.376255071424626,2588,"","BPQ100D"
+"AIP per lipid-free stage, no prescribed cholesterol medicine","stage_noTG_num",0.108665060655732,0.081137594782571,0.136192526528892,4.01694665497699e-08,2588,"","BPQ100D"

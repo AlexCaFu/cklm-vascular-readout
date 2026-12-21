@@ -1,0 +1,11 @@
+"item","n"
+"analytic sample",2460
+"no blood pressure reading and not on medication (htn NA)",30
+"fasting glucose above 124 and below 126 mg/dL",10
+"of these, classified neither prediabetes nor diabetes",3
+"alcohol intake missing",490
+"alcohol intake missing and classified MASLD",142
+"CKD",368
+"CKD with axis_cm_noLip FALSE (must be 0 by construction)",0
+"CKD with axis_cm_core FALSE",49
+"Other SLD",49

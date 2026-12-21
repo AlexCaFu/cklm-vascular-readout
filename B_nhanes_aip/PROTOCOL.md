@@ -1,0 +1,13 @@
+# PROTOCOL, Analysis B: AIP across CKLM components, NHANES
+Version 1.1, 17 November 2026. Written after the primary analysis; the 2021-2023 replication was added after independent verification.
+
+Question. Does AIP grade across CKM stage, steatotic liver disease and chronic kidney disease in a national survey with elastography?
+Primary estimates. Survey-weighted AIP difference per CKM stage step with lipid criteria removed from staging; AIP difference for MASLD and for CKD, each adjusted for age, sex and lipid-free stage 2 or higher.
+Falsification (fixed on 17 November 2026 under the author's delegation, after the results were known; not prespecified). AIP tracks an organ axis if, in the primary model, the survey-weighted difference has a 95% CI lower bound above 0 in both NHANES cycles (2017 to March 2020 and August 2021 to August 2023) and a point estimate of at least 0.07 in each. The axis is not tracked if the 95% CI includes 0 in either cycle. Rationale for 0.07: half the width of the medium-risk AIP band (0.10 to 0.24; Dobiasova M. Vnitr Lek 2006;52:64-71, PMID 16526201), so that a tracked axis moves AIP by at least half a risk category per stage step or between groups.
+Primary models and verdicts. Lipid-free CKM stage, per step: 0.106 (0.084 to 0.128) and 0.104 (0.081 to 0.127): tracked. MASLD, adjusted for age, sex and lipid-free stage 2 or higher: 0.251 (0.206 to 0.296) and 0.235 (0.185 to 0.285): tracked. CKD of moderate or higher KDIGO risk, same adjustment: 0.011 (-0.043 to 0.065) and 0.026 (-0.040 to 0.092): not tracked. These primary verdicts are the same for any minimum difference from 0 to 0.104. Secondary model (CKD adjusted for age and sex only): 0.058 (0.004 to 0.111) and 0.065 (0.005 to 0.124); below 0.07, not tracked, but this secondary verdict would reverse for a minimum of 0.057 or less, which is stated wherever it is reported.
+Sentence rung. Cross-sectional association. Trajectories are not tested.
+Data. NHANES 2017 to March 2020 pre-pandemic (primary) and August 2021 to August 2023 (replication), files and checksums in inputs_manifest.csv.
+AIP. log10(TG/HDL-C), mmol/L. Zhang et al. 2024 (PMC10782533) state base 10 and mmol/L; Cao et al. 2025 (PMC11788137) write "log" without the base; Zhang et al. 2026 full text not accessible.
+Design. survey::svydesign(ids = SDMVPSU, strata = SDMVSTRA, weights = fasting subsample weight, nest = TRUE); subset() on the design.
+Mexican American stratum. Reported as descriptive; cells below 30 unweighted participants fall below the minimum sample size of the NCHS Data Presentation Standards for Proportions (Parker et al. 2017, Vital Health Stat 2(175)), applied here by analogy to means.
+Deviations. See deviations.csv.
