@@ -1,0 +1,97 @@
+# Literature census, CKLM type: readout census of human vascular organoid studies.
+# Aligned with the census already deposited in cklm-vascular-readout v1.0.0
+# (A_readout_census/codebook.md, version 1 of 17 Nov 2026, and
+# codebook_clarification_v1.1.md, 17 Nov 2026). The deposited census covers
+# PubMed 2018 to 17 Nov 2026 (168 records, 94 included); this file is for
+# UPDATES: run search with --since 2026-11-17 so only newer records are coded.
+# Note: the deposited search limited publication date ([dp]); updates use the
+# Entrez date (when a record entered PubMed), so check overlap at the boundary.
+
+name: "Readout census of human vascular organoid studies (update of the deposited census)"
+max_records_per_run: 500
+
+# PMIDs already coded in the deposited census (A_readout_census/pmids.txt); never recoded.
+seen_seed: census_deposited_pmids.txt
+screen_group_size: 20
+
+queries:
+  vascular_organoids: '"blood vessel organoid"[tiab] OR "blood vessel organoids"[tiab] OR "vascular organoid"[tiab] OR "vascular organoids"[tiab] OR "vessel organoids"[tiab] OR "vessel organoid"[tiab]'
+query_suffix: ''
+
+criteria:
+  include:
+    - {id: I1, text: "Primary research article: original research, methods, brief report, resource, or letter with data."}
+    - {id: I2, text: "Human pluripotent-stem-cell-derived (ESC or iPSC) blood vessel organoids or vascular organoids are used as an experimental model."}
+    - {id: I3, text: "Some vascular phenotype of those organoids is shown or measured."}
+  exclude:
+    - {id: R1, text: "Review, commentary, editorial, protocol-only without new data, or conference abstract."}
+    - {id: R2, text: "Not human PSC-derived vascular organoids: animal cells, primary-cell spheroids only, tumor organoids, or organ organoids whose vascularization is the only use of the term without a vessel-organoid model."}
+    - {id: R3, text: "Vascular organoids used only as a cell source or co-culture partner, with no vascular phenotype reported."}
+    - {id: R4, text: "Other reason (state it in the reason)."}
+
+extraction:
+  instructions: >-
+    Apply codebook version 1 with clarification v1.1. Record what the paper states; never infer a number.
+    When several readouts exist, classify the most advanced one used for the main vascular phenotype.
+    Main vascular phenotype: the vascular phenotype of the human PSC-derived vascular organoids (or their
+    vessels after transplantation) in the first result that reports one; if the headline concerns another
+    tissue, use the first vascular-organoid result. For readout_primary, the evidence quotation is at most
+    15 words and its location (for example Methods, Figure 2) goes in notes.
+  document_fields:
+    - name: include
+      type: categorical
+      values: ["yes", "no"]
+      instructions: "yes only if criteria I1, I2 and I3 are all met in the full text."
+    - name: exclusion_reason
+      type: categorical
+      values: [R1, R2, R3, R4, none]
+      instructions: "One code when include is no (R1 review or nonprimary; R2 not human PSC-derived vascular organoids; R3 organoids only as cell source or co-culture partner, no vascular phenotype; R4 other, stated in notes); none when include is yes."
+    - name: organoid_model
+      type: categorical
+      values: [BVO, VO_other, VASC_HYBRID, NR]
+      instructions: "BVO: Wimmer-type self-organizing blood vessel organoid. VO_other: other vascular organoid protocol. VASC_HYBRID: vascular organoid fused or co-cultured with another organoid, vascular phenotype reported. NR for excluded records."
+    - name: readout_primary
+      type: categorical
+      values: [Q, M, S, P, NR]
+      instructions: >-
+        Most advanced method used to quantify the MAIN vascular phenotype (network, sprouting, basement membrane,
+        pericyte coverage, vessel diameter, EndMT markers by image). Q: images shown, no quantification of the
+        vascular phenotype. M: measurement done by the observer: manual tracing, manual counting, line or diameter
+        measurement by hand, user-drawn regions for intensity, observer scoring; ImageJ/Fiji named without a stated
+        automated plugin or procedure is M. S: automated segmentation or rule-based quantification software applied
+        to images without high-dimensional profiling, including ImageJ/Fiji plugins that detect and measure
+        structures automatically after thresholding or segmentation (AngioTool, Angiogenesis Analyzer, Vessel
+        Analysis, AnalyzeSkeleton/Skeleton, JACoP with automatic Costes threshold, Imaris automatic surfaces or
+        filaments, NoviSight, CellProfiler, custom scripts), even when the fields or sections analysed were
+        selected by the investigator. P: high-content image-based profiling (hundreds or more features per object)
+        or machine learning or deep learning on images. NR: quantification shown but its method not described
+        anywhere.
+    - name: non_image_readouts
+      type: text
+      instructions: "Comma-separated, from: scRNA, bulkRNA, proteomics, ATAC, flow, ELISA/cytokines, functional (perfusion, transplantation), other (name it). NR if none."
+    - name: blinding_reported
+      type: categorical
+      values: ["yes", "no"]
+    - name: exposure_type
+      type: text
+      instructions: "none (characterization only), synthetic (glucose, cytokines, lipids, drugs, toxins, pathogens, mechanical), genetic (edited or disease iPSC lines), patient_material (patient serum, plasma, extracellular vesicles, patient immune cells), or combinations joined by + in this fixed order: synthetic+genetic+patient_material."
+    - name: patient_derived_lines
+      type: categorical
+      values: ["yes", "no"]
+      instructions: "iPSC lines from patients with a disease."
+    - name: patient_fluid_or_EV
+      type: categorical
+      values: ["yes", "no"]
+      instructions: "Serum, plasma, extracellular vesicles or other biofluid from patients applied to the organoids."
+    - name: n_lines
+      type: text
+      instructions: "Integer or NR. Independent donors (genetic backgrounds) whose PSC lines were used for the main vascular readout; isogenic edited clones or reporter derivatives of one parental line count as one; a study-wide statement counts only if the text ties it to the organoid readout."
+    - name: n_differentiations
+      type: text
+      instructions: "Integer or NR: independent differentiation batches."
+    - name: n_organoids_per_group
+      type: text
+      instructions: "Integer or NR: smallest number of organoids quantified per group for the main readout."
+    - name: n_images_or_fields
+      type: text
+      instructions: "Integer or NR: images or fields quantified per group, if stated."

@@ -1,0 +1,7 @@
+"comparison","n","agree","pct_agree","kappa","lo","hi"
+"readout category: deposited vs Sonnet 5.5",61,54,88.5,0.841,0.731,0.951
+"readout category: deposited vs Opus 5.5",48,36,75,0.64,0.468,0.812
+"readout category: Sonnet 5.5 vs Opus 5.5",48,38,79.2,0.695,0.531,0.858
+"automated vs other: deposited vs Opus 5.5",48,43,89.6,0.718,0.494,0.943
+"automated vs other: Sonnet 5.5 vs Opus 5.5",48,44,91.7,0.766,0.553,0.98
+"patient material: deposited vs Opus 5.5 (all coded)",76,76,100,1,1,1

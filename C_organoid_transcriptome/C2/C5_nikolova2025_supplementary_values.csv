@@ -1,0 +1,44 @@
+source,quantity,gene,value,n
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,PECAM1,Padj 0,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,CDH5,Padj 0,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,APOE,Padj 0,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,VWF,Padj 1.23e-28,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,LRP1,Padj 4.23e-24,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,LPL,Padj 6.25e-80,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,LDLR,Padj 0.232,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,CD36,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,ANGPTL4,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,FABP4,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,AQP1,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,VLDLR,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,SCARB1,Padj 1,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,GPIHBP1,not in tested set,15828
+"Nikolova 2025 mmc1, Timecourse_EC_pt-dep-genes",pseudotime dependence in hBVO endothelial cells,OLR1,not in tested set,15828
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Placenta endothelium (organotypic conditions),,"median 0.176 (min 0.130, max 0.203)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Liver endothelium (organotypic conditions),,"median 0.115 (min 0.089, max 0.127)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Adrenal endothelium (organotypic conditions),,"median 0.245 (min 0.234, max 0.266)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Spleen endothelium (organotypic conditions),,"median 0.195 (min 0.139, max 0.217)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Eye endothelium (organotypic conditions),,"median 0.226 (min 0.189, max 0.283)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Kidney endothelium (organotypic conditions),,"median 0.343 (min 0.313, max 0.365)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Intestine endothelium (organotypic conditions),,"median 0.312 (min 0.247, max 0.376)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Stomach endothelium (organotypic conditions),,"median 0.320 (min 0.254, max 0.400)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Cerebellum endothelium (organotypic conditions),,"median 0.363 (min 0.257, max 0.392)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Cerebrum endothelium (organotypic conditions),,"median 0.346 (min 0.237, max 0.373)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Heart endothelium (organotypic conditions),,"median 0.310 (min 0.243, max 0.362)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Lung endothelium (organotypic conditions),,"median 0.353 (min 0.302, max 0.386)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Muscle endothelium (organotypic conditions),,"median 0.333 (min 0.278, max 0.365)",12
+"Nikolova 2025 mmc6, PCC Cao to organotypic hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Pancreas endothelium (organotypic conditions),,"median 0.428 (min 0.351, max 0.539)",12
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Placenta endothelium (transcription factor overexpression),,"median 0.167 (min 0.163, max 0.185)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Liver endothelium (transcription factor overexpression),,"median 0.096 (min 0.085, max 0.119)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Adrenal endothelium (transcription factor overexpression),,"median 0.214 (min 0.199, max 0.231)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Spleen endothelium (transcription factor overexpression),,"median 0.172 (min 0.163, max 0.199)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Eye endothelium (transcription factor overexpression),,"median 0.236 (min 0.236, max 0.257)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Kidney endothelium (transcription factor overexpression),,"median 0.326 (min 0.313, max 0.341)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Intestine endothelium (transcription factor overexpression),,"median 0.318 (min 0.310, max 0.338)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Stomach endothelium (transcription factor overexpression),,"median 0.357 (min 0.343, max 0.369)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Cerebellum endothelium (transcription factor overexpression),,"median 0.354 (min 0.352, max 0.378)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Cerebrum endothelium (transcription factor overexpression),,"median 0.335 (min 0.331, max 0.351)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Heart endothelium (transcription factor overexpression),,"median 0.283 (min 0.274, max 0.350)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Lung endothelium (transcription factor overexpression),,"median 0.352 (min 0.344, max 0.380)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Muscle endothelium (transcription factor overexpression),,"median 0.328 (min 0.317, max 0.351)",5
+"Nikolova 2025 mmc6, PCC Cao to TF OE hBVO ECs",Pearson correlation of hBVO endothelial transcriptome with fetal Pancreas endothelium (transcription factor overexpression),,"median 0.480 (min 0.466, max 0.494)",5

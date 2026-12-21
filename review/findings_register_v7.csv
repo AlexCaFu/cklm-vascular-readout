@@ -1,0 +1,34 @@
+id,reviewer,severity,finding,action,status,evidence
+F01,R5,blocking,Census counts three studies twice (preprint and journal article),"Removed under exclusion reason R5; census is 91 studies, 61 with full text (coding v1.2)",fixed in v7,A/check/changes_v1.1_to_v1.2.csv
+F02,"R4, audit D12",blocking,Two readouts coded S use investigator-drawn regions,Recoded M with the quoted sentences,fixed in v7,A/check/changes_v1.1_to_v1.2.csv
+F03,"R1, R2",blocking,Automated share reported on different denominators for each coding,All three codings reported on the common 48 studies; deposited coding stated as the upper estimate,fixed in v7,F/F2_three_way_estimates.csv
+F04,R4,blocking,claude-opus-5-5 presented as an independent recoder although it produced the deposited coding,"Stated in Methods, Results and Supplementary Table S8d",fixed in v7,manuscript v7
+F05,R2,blocking,Pooled CKD contrast rounded to 0.00 to 0.07 and pooled by z intervals,"Combined survey design: 0.037 (-0.002 to 0.075), p 0.063; text says the upper limit exceeds 0.07 and the rule has low power",fixed in v7,B4/B4_combined_design_estimates.csv
+F06,R2,blocking,Linear per-stage and per-axis slopes reported although linearity and equal axis effects are rejected,Stage reported as factor contrasts; axes reported mutually adjusted,fixed in v7,B4/B4_tests.csv
+F07,R2,blocking,Overlapping intervals used to say lipid markers cannot be ranked,Paired within-participant contrast reported,fixed in v7,B4/B4_combined_design_estimates.csv
+F08,"R1, R3",blocking,GSE164268 (GPIHBP1 in 13.8% to 23.3% of cultured cells) absent from the main text,"Reported in abstract, Results and Table 1",fixed in v7,C2/C4_GSE164268_singlecell_detection.csv
+F09,R3,blocking,Causal reading of the culture versus transplant contrast,Rewritten as descriptive with the named differences between experiments,fixed in v7,manuscript v7
+F10,R1,blocking,VWF 41% given as the diabetic value,"Corrected: 34% diabetic, 41% control",fixed in v7,C3/C6_nikolova_diabetes_panel_by_condition.csv
+F11,R1,blocking,Table 1: LPL 'more under diabetic culture' and GPIHBP1 'at or near zero in culture',Row rewritten,fixed in v7,manuscript v7
+F12,R4,blocking,AI statement contradicted the Methods and named the models inconsistently,"Statement rewritten by task and model; application keeps no per-step model log, which is stated",fixed in v7,manuscript v7
+F13,"R2, R5",blocking,Abstract omitted sample count and p value for the classifier and did not state the hypothesis as testable,Abstract rewritten (251 words),fixed in v7,manuscript v7
+F14,R2,decision,Standardized difference 0.8 has no pilot basis,Labeled as an assumption; 0.5 scenario added (32 donors; 16 to 44),fixed in v7,D/D2_min_donors_80_by_effect_size.csv
+F15,R3,improvement,Vesicle-stage logic: passenger inference and lipoprotein co-isolation,Sentence corrected; two references proposed as placeholders (Crossref-verified),"fixed in v7, citations to insert in EndNote",manuscript v7
+F16,"R2, R4",decision,Post hoc analyses and thresholds not labeled,"Labeled in Methods, Results, Figure 2 legend and Discussion",fixed in v7,manuscript v7
+F17,R2,decision,"Selection after the fasting weight, uncorrected interaction tests, apoB not analyzed",Disclosed with retention 89.9% and 84.6%,fixed in v7,B4/B4_sample_flow.csv
+F18,R5,blocking,"Census limits (one database, six phrases, abstract-only records, no registration, no appraisal) not stated",Stated in Methods and Discussion,fixed in v7,manuscript v7
+F19,R5,blocking,"Figures: text below 8 pt, raster panel A, citation order","Figures 1 to 3 redrawn at 180 mm, 600 dpi, text 8 pt or larger; Figure 1A cited first",fixed in v7,"fig/, B2/"
+F20,R5,blocking,Ethics statement and Supplementary material section missing; abbreviations undefined,"Added; CKLM, NHANES, MISEV, LDL, HDL, VWF, ANGPTL4 defined at first use",fixed in v7,manuscript v7
+F21,R4,blocking,"Supplement: stale S1 paragraph, Table S1 rows, old covariate in Methods S2 and Table S2, missing Table S9",Updated or marked superseded; tables renumbered S9 and S10,fixed in v7,supp/Supplementary_Material.md
+F22,R4,blocking,"Data availability omitted the second NHANES cycle, audit registers and Python code",Added,fixed in v7,manuscript v7
+F23,R5,blocking,"Citations typed as [CITE: ...] instead of EndNote fields (ten markers); duplicate references 10/15, 23/50, 39/51; DOIs not printed",Cannot be done by script without corrupting the library link,"open: author, in EndNote",manuscript v7
+F24,R5,blocking,"Reference list defects from the library records (truncated corporate authors, 'Volume 17 - 2026', missing article numbers)","Listed in R5_line_edits_status_v7.csv, L108 to L121","open: author, in EndNote",review/v7/R5_line_edits_status_v7.csv
+F25,R5,blocking,"Title page: name order, '#' mark to be replaced by a dagger, affiliation 3 unassigned",Not changed; author information,open: author,manuscript v7
+F26,R5,blocking,Author contributions placeholder,Not changed,open: author,manuscript v7
+F27,R4,decision,Conflict of interest statement versus the senior author's advisory roles,Not changed; author declaration,open: author,manuscript v7
+F28,R4,blocking,Tool that generated the graphical abstract is not named; graphical abstract text contradicts the manuscript ('not kidney disease'; 0.3% is the control value),Placeholder in the AI statement; graphical abstract not redrawn,open: author to name the tool and approve a corrected graphical abstract,manuscript v7
+F29,R4,blocking,No person has verified the census coding,Limitation kept in the text; ten-study author check form is ready,open: author,Author_verification_10_studies.docx
+F30,R4,blocking,"Deposit metadata, stale files, abstracts in records.json, hard-coded paths",Updated in deposit v1.1.0 (not published),fixed in the package; publication waits for approval,deposit
+F31,R5,decision,Topic Editor affiliation may match an author affiliation,Placeholder in the cover letter,open: author,letter/cover_letter_v7.md
+F32,R5,decision,"Abstract word limit, reference style and Research Topic deadline not confirmed on the journal pages",Guidelines page read on 21 November 2026 gives no word limit; article types page to be read at submission,open,frontiersin.org/guidelines/author-guidelines
+F33,R3,note,Biology reviewer was stopped by the model's safeguards after returning its report,Only findings testable against a result file or a registry record were acted on,recorded,

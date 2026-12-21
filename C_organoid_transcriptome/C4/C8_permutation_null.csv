@@ -1,0 +1,11 @@
+samples_labeled_control,pooled_heldout_auc,is_true_labeling
+"Control1,Control2",0.7525683291699438,True
+"Control1,Diabetic1",0.4405957677238509,False
+"Control1,Diabetic2",0.0023376057096344545,False
+"Control1,Diabetic3",0.011918875273107248,False
+"Control2,Diabetic1",0.0033401471979727757,False
+"Control2,Diabetic2",0.20634654370820227,False
+"Control2,Diabetic3",0.07762700444870337,False
+"Diabetic1,Diabetic2",0.4660552025618868,False
+"Diabetic1,Diabetic3",0.21030113451276417,False
+"Diabetic2,Diabetic3",0.8993636628355116,False

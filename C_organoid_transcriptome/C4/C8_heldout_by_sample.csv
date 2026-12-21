@@ -1,0 +1,6 @@
+sample,condition,n_cells,mean_predicted_probability_diabetic
+Control1,Control,3497,0.332
+Control2,Control,1145,0.104
+Diabetic1,Diabetic,531,0.347
+Diabetic2,Diabetic,499,0.818
+Diabetic3,Diabetic,133,0.957

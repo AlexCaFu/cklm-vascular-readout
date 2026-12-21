@@ -1,0 +1,4 @@
+file,url,bytes,sha256,accessed
+GSE108726_RAW.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE108nnn/GSE108726/suppl/GSE108726_RAW.tar,481280,92b062f41e68172b607e75ec3a55ac3e2779e14e7db70f3967f8031e536a16c6,2026-11-18
+GSE263425_raw_counts.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE263nnn/GSE263425/suppl/GSE263425_raw_counts.txt.gz,4615619,4e45200ea5eb50c959d3e0b1809eee01c35534c525699660fd98286baf3ea392,2026-11-18
+GSE164268_RAW.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164268/suppl/GSE164268_RAW.tar,213626880,81a55b21235ccd2e04e943210080e1876c33bf3f408429d83e405d1ec3e8d177,2026-11-18

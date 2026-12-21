@@ -1,0 +1,10 @@
+suppressPackageStartupMessages(library(Matrix))
+args <- commandArgs(trailingOnly = TRUE); out <- args[2]
+y <- readRDS(file.path(args[1], "diabetes_bvo.seurat.rds")); m2 <- attr(y, "meta.data")
+c2 <- attr(attr(y, "assays")[["RNA"]], "counts"); rm(y); gc()
+cat("genes:", nrow(c2), " mouse-like prefixes:", sum(grepl("^(mm10|GRCm|mouse)", rownames(c2))), "\n")
+k <- m2$major_ct == "Endothelial" & m2$condition %in% c("Control", "Diabetic")
+writeMM(c2[, k], file.path(out, "diab_ec_counts.mtx"))
+writeLines(rownames(c2), file.path(out, "diab_ec_genes.txt"))
+write.csv(m2[k, c("sample", "condition", "nCount_RNA")], file.path(out, "diab_ec_meta.csv"))
+cat("exported EC cells:", sum(k), "\n")

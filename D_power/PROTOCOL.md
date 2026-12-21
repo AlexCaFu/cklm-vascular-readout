@@ -1,0 +1,13 @@
+# PROTOCOL, Analysis D: serum donors and organoids needed for stage 3 (projection)
+Version 1.1, 17 November 2026.
+
+Endpoint (fixed before simulation). Basement membrane thickness, standardized; difference between two exposure classes d = 0.8.
+Design. Organoid within differentiation batch within serum donor within class; 2 batches per donor; 5 or 15 organoids per batch; 4 to 20 donors per class.
+Variance shares. SCENARIOS: donor 0.1, 0.3, 0.5; batch 0.1; sensitivity with donor and batch shares halved and doubled. No published variance decomposition for blood vessel organoid morphometry was found, and most census studies used one line (results_counts_by_readout.csv). Decision taken on 17 November 2026 under the author's delegation: the scenario grid is accepted and anchored to published values. Donor shares of 10%, 30% and 50% bracket the 5% to 46% of iPSC phenotype variance that arises between individuals (Kilpinen et al. Nature 2017;546:370-375, doi:10.1038/nature22403; corrigendum doi:10.1038/nature23012), the closest available estimate; it concerns stem cell donors, not serum donors, so it is an analogue and not an estimate for this design. The batch share was extended to 20% and 30% because differentiation batch was the largest source of transcriptional variation in kidney organoids (Phipson et al. Nat Methods 2019;16:79-87, doi:10.1038/s41592-018-0253-2); see v1.3.
+Method. 1,000 simulations per scenario, seed 20261117, two-sample t test on donor means (exact for a balanced nested design); Monte Carlo 95% CI of power.
+Sentence rung. Projection.
+Superseded. D_power.R (analytic two-level version, v1.0) is kept for comparison; manuscript numbers come from D_power_sim.R.
+
+Version 1.2 (17 November 2026, after independent recheck). Exact power from the noncentral t distribution on donor means was added for every scenario (D_power_exact.csv, D_min_donors_80_exact.csv); the manuscript reports the exact minimum number of donors, with the simulated power for the central scenario. The simulation grid skipped 7, 9, 11, 13, 14 and 16 to 19 donors, so it cannot give the minimum by itself.
+
+Version 1.3 (17 November 2026). D_power_batch_sensitivity.R gives exact power with batch shares 0.1, 0.2 and 0.3, 2 or 3 batches and 5 or 15 organoids per batch (D_power_exact_batch_sensitivity.csv, D_min_donors_80_exact_batch_sensitivity.csv). Central scenario (donor 0.3, 2 batches, 5 organoids per batch): 12 donors per class at batch 0.1, 13 at 0.2 and 14 at 0.3. Recommendation: plan 14 donors per class, or block differentiation batches across exposure classes so that batch drops out of the class contrast.
